@@ -1,0 +1,6603 @@
+{
+  "u.s. bank altitude reserve": {
+    "card_name": "U.S. Bank Altitude Reserve",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 50000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Altitude Reserve",
+        "section": "personal",
+        "rank": 1
+      }
+    ]
+  },
+  "wells fargo propel world": {
+    "card_name": "Wells Fargo Propel World",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 40000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Wells Fargo Propel World",
+        "section": "personal",
+        "rank": 2
+      }
+    ]
+  },
+  "citi premier": {
+    "card_name": "Citi Premier",
+    "card_ids": [
+      "citi_strata_premier"
+    ],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Citi Premier",
+        "section": "personal",
+        "rank": 3
+      },
+      {
+        "date": "2021-08",
+        "bonus_points": 80000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Citi Premier",
+        "section": "personal",
+        "rank": 4
+      },
+      {
+        "date": "2023-05",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Citi Premier",
+        "section": "personal",
+        "rank": 18
+      }
+    ]
+  },
+  "bank of america premium rewards": {
+    "card_name": "Bank of America Premium Rewards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 50000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Premium Rewards",
+        "section": "personal",
+        "rank": 4
+      },
+      {
+        "date": "2023-08",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Premium Rewards",
+        "section": "personal",
+        "rank": 10
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Premium Rewards",
+        "section": "personal",
+        "rank": 20
+      }
+    ]
+  },
+  "chase sapphire preferred": {
+    "card_name": "Chase Sapphire Preferred",
+    "card_ids": [
+      "chase_sapphire_preferred"
+    ],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Sapphire Preferred",
+        "section": "personal",
+        "rank": 5
+      },
+      {
+        "date": "2020-09",
+        "bonus_points": 80000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Sapphire Preferred",
+        "section": "personal",
+        "rank": 1
+      },
+      {
+        "date": "2021-08",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Sapphire Preferred",
+        "section": "personal",
+        "rank": 3
+      },
+      {
+        "date": "2022-05",
+        "bonus_points": 80000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": 4000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Sapphire Preferred",
+        "section": "personal",
+        "rank": 1
+      },
+      {
+        "date": "2024-11",
+        "bonus_points": 70000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Sapphire Preferred",
+        "section": "personal",
+        "rank": 1
+      },
+      {
+        "date": "2025-05",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 5000.0,
+        "min_spend_months": 3,
+        "card_name": "Chase Sapphire Preferred",
+        "section": "personal",
+        "rank": 1
+      }
+    ]
+  },
+  "chase ihg premier": {
+    "card_name": "Chase IHG Premier",
+    "card_ids": [
+      "chase_ihg_premier"
+    ],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 140000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase IHG Premier",
+        "section": "personal",
+        "rank": 6
+      },
+      {
+        "date": "2021-08",
+        "bonus_points": 150000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase IHG Premier",
+        "section": "personal",
+        "rank": 8
+      },
+      {
+        "date": "2024-07",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase IHG Premier",
+        "section": "personal",
+        "rank": 2
+      }
+    ]
+  },
+  "bank of america alaska": {
+    "card_name": "Bank of America Alaska",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 40000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Alaska",
+        "section": "personal",
+        "rank": 7
+      },
+      {
+        "date": "2023-05",
+        "bonus_points": 70000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "Bank of America Alaska",
+        "section": "personal",
+        "rank": 8
+      }
+    ]
+  },
+  "barclays aviator": {
+    "card_name": "Barclays Aviator",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 60000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Aviator",
+        "section": "personal",
+        "rank": 8
+      }
+    ]
+  },
+  "lafayette federal credit union mastercard": {
+    "card_name": "Lafayette Federal Credit Union Mastercard",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 600,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Lafayette Federal Credit Union Mastercard",
+        "section": "personal",
+        "rank": 9
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 600,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Lafayette Federal Credit Union Mastercard",
+        "section": "personal",
+        "rank": 30
+      }
+    ]
+  },
+  "bbva select": {
+    "card_name": "BBVA Select",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 4000.0,
+        "min_spend_months": null,
+        "card_name": "BBVA Select",
+        "section": "personal",
+        "rank": 10
+      }
+    ]
+  },
+  "u.s. bank radisson rewards": {
+    "card_name": "U.S. Bank Radisson Rewards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 120000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Radisson Rewards",
+        "section": "personal",
+        "rank": 11
+      },
+      {
+        "date": "2020-11",
+        "bonus_points": 125000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Radisson Rewards",
+        "section": "personal",
+        "rank": 14
+      }
+    ]
+  },
+  "capital one savor": {
+    "card_name": "Capital One Savor",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": 95.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Capital One Savor",
+        "section": "personal",
+        "rank": 12
+      }
+    ]
+  },
+  "star trek": {
+    "card_name": "Star Trek",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": 39.0,
+        "min_spend": 2000.0,
+        "min_spend_months": null,
+        "card_name": "Star Trek",
+        "section": "personal",
+        "rank": 13
+      }
+    ]
+  },
+  "ridgewood savings bank": {
+    "card_name": "Ridgewood Savings Bank",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Ridgewood Savings Bank",
+        "section": "personal",
+        "rank": 15
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Ridgewood Savings Bank",
+        "section": "personal",
+        "rank": 41
+      }
+    ]
+  },
+  "discover it miles": {
+    "card_name": "Discover it Miles",
+    "card_ids": [
+      "discover_it"
+    ],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 100,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Discover it Miles",
+        "section": "personal",
+        "rank": 16
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 100,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Discover it Miles",
+        "section": "personal",
+        "rank": 46
+      }
+    ]
+  },
+  "chase freedom/chase freedom unlimited": {
+    "card_name": "Chase Freedom/Chase Freedom Unlimited",
+    "card_ids": [
+      "chase_freedom_unlimited"
+    ],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Freedom/Chase Freedom Unlimited",
+        "section": "personal",
+        "rank": 17
+      }
+    ]
+  },
+  "vantagewest": {
+    "card_name": "VantageWest",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "VantageWest",
+        "section": "personal",
+        "rank": 18
+      },
+      {
+        "date": "2020-09",
+        "bonus_points": 400,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "VantageWest",
+        "section": "personal",
+        "rank": 25
+      }
+    ]
+  },
+  "citi double cash": {
+    "card_name": "Citi Double Cash",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 100,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Citi Double Cash",
+        "section": "personal",
+        "rank": 19
+      },
+      {
+        "date": "2022-10",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 1500.0,
+        "min_spend_months": null,
+        "card_name": "Citi Double Cash",
+        "section": "personal",
+        "rank": 20
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 1500.0,
+        "min_spend_months": null,
+        "card_name": "Citi Double Cash",
+        "section": "personal",
+        "rank": 37
+      }
+    ]
+  },
+  "u.s. bank leverage business card": {
+    "card_name": "U.S. Bank Leverage Business Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 750,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 7500.0,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Leverage Business Card",
+        "section": "business",
+        "rank": 1
+      }
+    ]
+  },
+  "u.s. bank business cash rewards card": {
+    "card_name": "U.S. Bank Business Cash Rewards Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 4500.0,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Business Cash Rewards Card",
+        "section": "business",
+        "rank": 2
+      }
+    ]
+  },
+  "wells fargo business platinum": {
+    "card_name": "Wells Fargo Business Platinum",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Wells Fargo Business Platinum",
+        "section": "business",
+        "rank": 3
+      }
+    ]
+  },
+  "barclays aviator business": {
+    "card_name": "Barclays Aviator Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 75000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Aviator Business",
+        "section": "business",
+        "rank": 4
+      },
+      {
+        "date": "2021-09",
+        "bonus_points": 80000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Aviator Business",
+        "section": "business",
+        "rank": 9
+      }
+    ]
+  },
+  "chase ink cash": {
+    "card_name": "Chase Ink Cash",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Ink Cash",
+        "section": "business",
+        "rank": 5
+      },
+      {
+        "date": "2021-01",
+        "bonus_points": 750,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Ink Cash",
+        "section": "business",
+        "rank": 2
+      }
+    ]
+  },
+  "bank of america cash rewards": {
+    "card_name": "Bank of America Cash Rewards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Bank of America Cash Rewards",
+        "section": "business",
+        "rank": 7
+      }
+    ]
+  },
+  "chase southwest business performance": {
+    "card_name": "Chase Southwest Business Performance",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 25000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Southwest Business Performance",
+        "section": "business",
+        "rank": 9
+      },
+      {
+        "date": "2023-12",
+        "bonus_points": 80000,
+        "bonus_currency": "points",
+        "annual_fee": 199.0,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Southwest Business Performance",
+        "section": "business",
+        "rank": 9
+      },
+      {
+        "date": "2025-11",
+        "bonus_points": 120000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 10000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Southwest Business Performance",
+        "section": "business",
+        "rank": 16
+      }
+    ]
+  },
+  "pnc businessoptions": {
+    "card_name": "PNC BusinessOptions",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 750,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "PNC BusinessOptions",
+        "section": "business",
+        "rank": 10
+      },
+      {
+        "date": "2025-03",
+        "bonus_points": 800,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "PNC BusinessOptions",
+        "section": "business",
+        "rank": 16
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 800,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "PNC BusinessOptions",
+        "section": "business",
+        "rank": 21
+      }
+    ]
+  },
+  "barclays hawaiian business": {
+    "card_name": "Barclays Hawaiian Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 70000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Hawaiian Business",
+        "section": "business",
+        "rank": 11
+      },
+      {
+        "date": "2021-11",
+        "bonus_points": 90000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Hawaiian Business",
+        "section": "business",
+        "rank": 11
+      }
+    ]
+  },
+  "barclays jetblue": {
+    "card_name": "Barclays JetBlue",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays JetBlue",
+        "section": "business",
+        "rank": 12
+      }
+    ]
+  },
+  "american express blue business cash": {
+    "card_name": "American Express Blue Business Cash",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 15000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Blue Business Cash",
+        "section": "business",
+        "rank": 13
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 15000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Blue Business Cash",
+        "section": "business",
+        "rank": 26
+      }
+    ]
+  },
+  "amazing business credit card": {
+    "card_name": "AmaZing Business Credit Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "AmaZing Business Credit Card",
+        "section": "business",
+        "rank": 14
+      },
+      {
+        "date": "2021-04",
+        "bonus_points": 1500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "AmaZing Business Credit Card",
+        "section": "business",
+        "rank": 13
+      },
+      {
+        "date": "2025-05",
+        "bonus_points": 1000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "AmaZing Business Credit Card",
+        "section": "business",
+        "rank": 17
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 1000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "AmaZing Business Credit Card",
+        "section": "business",
+        "rank": 22
+      }
+    ]
+  },
+  "american express amazon prime business card": {
+    "card_name": "American Express Amazon Prime Business Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-06",
+        "bonus_points": 100,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Amazon Prime Business Card",
+        "section": "business",
+        "rank": 15
+      }
+    ]
+  },
+  "capital one venture": {
+    "card_name": "Capital One Venture",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-09",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": 3,
+        "card_name": "Capital One Venture",
+        "section": "personal",
+        "rank": 3
+      },
+      {
+        "date": "2022-06",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": 4000.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Venture",
+        "section": "personal",
+        "rank": 9
+      },
+      {
+        "date": "2025-05",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Venture",
+        "section": "personal",
+        "rank": 4
+      },
+      {
+        "date": "2025-11",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Capital One Venture",
+        "section": "personal",
+        "rank": 5
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Capital One Venture",
+        "section": "personal",
+        "rank": 6
+      }
+    ]
+  },
+  "chase united club card": {
+    "card_name": "Chase United Club Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-09",
+        "bonus_points": 100000,
+        "bonus_currency": "miles",
+        "annual_fee": 525.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase United Club Card",
+        "section": "personal",
+        "rank": 7
+      }
+    ]
+  },
+  "american express gold": {
+    "card_name": "American Express Gold",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-09",
+        "bonus_points": 35000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Gold",
+        "section": "personal",
+        "rank": 14
+      },
+      {
+        "date": "2021-09",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Gold",
+        "section": "personal",
+        "rank": 8
+      },
+      {
+        "date": "2021-11",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Gold",
+        "section": "personal",
+        "rank": 7
+      },
+      {
+        "date": "2022-04",
+        "bonus_points": 90000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Gold",
+        "section": "personal",
+        "rank": 1
+      },
+      {
+        "date": "2022-06",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Gold",
+        "section": "personal",
+        "rank": 2
+      },
+      {
+        "date": "2022-10",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 4000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Gold",
+        "section": "personal",
+        "rank": 6
+      },
+      {
+        "date": "2023-05",
+        "bonus_points": 90000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 4000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Gold",
+        "section": "personal",
+        "rank": 11
+      },
+      {
+        "date": "2023-06",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 4000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Gold",
+        "section": "personal",
+        "rank": 11
+      },
+      {
+        "date": "2023-06",
+        "bonus_points": 90000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 4000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Gold",
+        "section": "personal",
+        "rank": 12
+      },
+      {
+        "date": "2023-08",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 4000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Gold",
+        "section": "personal",
+        "rank": 7
+      },
+      {
+        "date": "2023-08",
+        "bonus_points": 90000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 4000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Gold",
+        "section": "personal",
+        "rank": 8
+      },
+      {
+        "date": "2023-10",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 4000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Gold",
+        "section": "personal",
+        "rank": 6
+      },
+      {
+        "date": "2023-10",
+        "bonus_points": 90000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 4000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Gold",
+        "section": "personal",
+        "rank": 7
+      },
+      {
+        "date": "2023-12",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 4000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Gold",
+        "section": "personal",
+        "rank": 6
+      },
+      {
+        "date": "2024-08",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Gold",
+        "section": "personal",
+        "rank": 9
+      }
+    ]
+  },
+  "bank of america air france/klm flyingblue": {
+    "card_name": "Bank of America Air France/KLM FlyingBlue",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-09",
+        "bonus_points": 50000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Air France/KLM FlyingBlue",
+        "section": "personal",
+        "rank": 15
+      },
+      {
+        "date": "2022-06",
+        "bonus_points": 70000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Air France/KLM FlyingBlue",
+        "section": "personal",
+        "rank": 16
+      },
+      {
+        "date": "2026-02",
+        "bonus_points": 70000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "Bank of America Air France/KLM FlyingBlue",
+        "section": "personal",
+        "rank": 13
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 70000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "Bank of America Air France/KLM FlyingBlue",
+        "section": "personal",
+        "rank": 16
+      }
+    ]
+  },
+  "american express cash magnet": {
+    "card_name": "American Express Cash Magnet",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-09",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Cash Magnet",
+        "section": "personal",
+        "rank": 16
+      }
+    ]
+  },
+  "chase marriott bonvoy boundless": {
+    "card_name": "Chase Marriott Bonvoy Boundless",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-09",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Marriott Bonvoy Boundless",
+        "section": "personal",
+        "rank": 18
+      },
+      {
+        "date": "2021-09",
+        "bonus_points": 50000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Marriott Bonvoy Boundless",
+        "section": "personal",
+        "rank": 21
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 5,
+        "bonus_currency": "nights",
+        "annual_fee": 95.0,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Marriott Bonvoy Boundless",
+        "section": "personal",
+        "rank": 4
+      }
+    ]
+  },
+  "chase united explorer": {
+    "card_name": "Chase United Explorer",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-09",
+        "bonus_points": 60000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": 10000.0,
+        "min_spend_months": null,
+        "card_name": "Chase United Explorer",
+        "section": "personal",
+        "rank": 21
+      },
+      {
+        "date": "2020-12",
+        "bonus_points": 70000,
+        "bonus_currency": "miles",
+        "annual_fee": 95.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase United Explorer",
+        "section": "personal",
+        "rank": 13
+      },
+      {
+        "date": "2026-03",
+        "bonus_points": 85000,
+        "bonus_currency": "points",
+        "annual_fee": 150.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase United Explorer",
+        "section": "personal",
+        "rank": 13
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 85000,
+        "bonus_currency": "points",
+        "annual_fee": 150.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase United Explorer",
+        "section": "personal",
+        "rank": 15
+      }
+    ]
+  },
+  "fnbo fordpass": {
+    "card_name": "FNBO FordPass",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-09",
+        "bonus_points": 100,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": null,
+        "card_name": "FNBO FordPass",
+        "section": "personal",
+        "rank": 22
+      }
+    ]
+  },
+  "u.s. bank cash+": {
+    "card_name": "U.S. Bank Cash+",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-09",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Cash+",
+        "section": "personal",
+        "rank": 26
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Cash+",
+        "section": "personal",
+        "rank": 48
+      }
+    ]
+  },
+  "american express schwab investor card": {
+    "card_name": "American Express Schwab Investor Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-09",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Schwab Investor Card",
+        "section": "personal",
+        "rank": 27
+      }
+    ]
+  },
+  "bank of america alaska airlines": {
+    "card_name": "Bank of America Alaska Airlines",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-09",
+        "bonus_points": 40000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Alaska Airlines",
+        "section": "business",
+        "rank": 7
+      },
+      {
+        "date": "2022-10",
+        "bonus_points": 70000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Alaska Airlines",
+        "section": "business",
+        "rank": 8
+      }
+    ]
+  },
+  "barclays jetblue plus": {
+    "card_name": "Barclays jetBlue Plus",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-11",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays jetBlue Plus",
+        "section": "personal",
+        "rank": 2
+      },
+      {
+        "date": "2024-08",
+        "bonus_points": 80000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays jetBlue Plus",
+        "section": "personal",
+        "rank": 10
+      },
+      {
+        "date": "2026-03",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": 99.0,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Jetblue Plus",
+        "section": "personal",
+        "rank": 25
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": 99.0,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Jetblue Plus",
+        "section": "personal",
+        "rank": 27
+      }
+    ]
+  },
+  "chase marriott bonvoy boundless five free night certificates up to": {
+    "card_name": "Chase Marriott Bonvoy Boundless Five Free Night Certificates Up To",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-11",
+        "bonus_points": 50000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Marriott Bonvoy Boundless Five Free Night Certificates Up To",
+        "section": "personal",
+        "rank": 5
+      }
+    ]
+  },
+  "chase ihg": {
+    "card_name": "Chase IHG",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-11",
+        "bonus_points": 140000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase IHG",
+        "section": "personal",
+        "rank": 9
+      }
+    ]
+  },
+  "american express marriott bonvoy brilliant": {
+    "card_name": "American Express Marriott Bonvoy Brilliant",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-11",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Marriott Bonvoy Brilliant",
+        "section": "personal",
+        "rank": 27
+      },
+      {
+        "date": "2021-04",
+        "bonus_points": 125000,
+        "bonus_currency": "points",
+        "annual_fee": 450.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Marriott Bonvoy Brilliant",
+        "section": "personal",
+        "rank": 3
+      },
+      {
+        "date": "2021-09",
+        "bonus_points": 85000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Marriott Bonvoy Brilliant",
+        "section": "personal",
+        "rank": 14
+      },
+      {
+        "date": "2024-03",
+        "bonus_points": 185000,
+        "bonus_currency": "points",
+        "annual_fee": 650.0,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Marriott Bonvoy Brilliant",
+        "section": "personal",
+        "rank": 8
+      }
+    ]
+  },
+  "chase ink preferred": {
+    "card_name": "Chase Ink Preferred",
+    "card_ids": [
+      "chase_ink_preferred"
+    ],
+    "data_points": [
+      {
+        "date": "2020-11",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 15000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Ink Preferred",
+        "section": "business",
+        "rank": 1
+      },
+      {
+        "date": "2021-06",
+        "bonus_points": 160000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 15000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Ink Preferred",
+        "section": "business",
+        "rank": 1
+      },
+      {
+        "date": "2021-06",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 15000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Ink Preferred",
+        "section": "business",
+        "rank": 3
+      },
+      {
+        "date": "2021-08",
+        "bonus_points": 160000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 15000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Ink Preferred",
+        "section": "business",
+        "rank": 1
+      },
+      {
+        "date": "2021-08",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 15000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Ink Preferred",
+        "section": "business",
+        "rank": 3
+      },
+      {
+        "date": "2021-09",
+        "bonus_points": 160000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 15000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Ink Preferred",
+        "section": "business",
+        "rank": 1
+      },
+      {
+        "date": "2021-09",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 15000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Ink Preferred",
+        "section": "business",
+        "rank": 3
+      },
+      {
+        "date": "2021-11",
+        "bonus_points": 160000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 15000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Ink Preferred",
+        "section": "business",
+        "rank": 1
+      },
+      {
+        "date": "2021-11",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 15000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Ink Preferred",
+        "section": "business",
+        "rank": 3
+      },
+      {
+        "date": "2024-08",
+        "bonus_points": 120000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 8000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Ink Preferred",
+        "section": "business",
+        "rank": 2
+      }
+    ]
+  },
+  "barclays jetblue business": {
+    "card_name": "Barclays jetBlue Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-11",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays jetBlue Business",
+        "section": "business",
+        "rank": 3
+      }
+    ]
+  },
+  "marriott bonvoy american express business": {
+    "card_name": "Marriott Bonvoy American Express Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-11",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Marriott Bonvoy American Express Business",
+        "section": "business",
+        "rank": 15
+      }
+    ]
+  },
+  "american express platinum": {
+    "card_name": "American Express Platinum",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-12",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 1
+      },
+      {
+        "date": "2021-08",
+        "bonus_points": 125000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 1
+      },
+      {
+        "date": "2023-05",
+        "bonus_points": 150000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 4
+      },
+      {
+        "date": "2023-05",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 5
+      },
+      {
+        "date": "2023-06",
+        "bonus_points": 150000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 4
+      },
+      {
+        "date": "2023-06",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 5
+      },
+      {
+        "date": "2023-08",
+        "bonus_points": 150000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 4
+      },
+      {
+        "date": "2023-08",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 5
+      },
+      {
+        "date": "2023-10",
+        "bonus_points": 150000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 3
+      },
+      {
+        "date": "2023-10",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 4
+      },
+      {
+        "date": "2023-12",
+        "bonus_points": 150000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 3
+      },
+      {
+        "date": "2023-12",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 4
+      },
+      {
+        "date": "2024-02",
+        "bonus_points": 150000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 3
+      },
+      {
+        "date": "2024-02",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 4
+      },
+      {
+        "date": "2024-03",
+        "bonus_points": 150000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 3
+      },
+      {
+        "date": "2024-03",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 4
+      },
+      {
+        "date": "2024-04",
+        "bonus_points": 150000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 3
+      },
+      {
+        "date": "2024-04",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 4
+      },
+      {
+        "date": "2024-06",
+        "bonus_points": 175000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 3
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 175000,
+        "bonus_currency": "points",
+        "annual_fee": 895.0,
+        "min_spend": 8000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Platinum",
+        "section": "personal",
+        "rank": 3
+      }
+    ]
+  },
+  "barclays choice privileges": {
+    "card_name": "Barclays Choice Privileges",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2020-12",
+        "bonus_points": 50000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Choice Privileges",
+        "section": "personal",
+        "rank": 21
+      },
+      {
+        "date": "2021-11",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Choice Privileges",
+        "section": "personal",
+        "rank": 22
+      },
+      {
+        "date": "2021-11",
+        "bonus_points": 50000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Choice Privileges",
+        "section": "personal",
+        "rank": 36
+      }
+    ]
+  },
+  "chase southwest personal": {
+    "card_name": "Chase Southwest Personal",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-01",
+        "bonus_points": 80000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Southwest Personal",
+        "section": "personal",
+        "rank": 3
+      }
+    ]
+  },
+  "penfed pathfinder rewards": {
+    "card_name": "PenFed Pathfinder Rewards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-01",
+        "bonus_points": 50000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "PenFed Pathfinder Rewards",
+        "section": "personal",
+        "rank": 9
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 50000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "PenFed Pathfinder Rewards",
+        "section": "personal",
+        "rank": 31
+      }
+    ]
+  },
+  "skyone platinum elite credit card": {
+    "card_name": "SkyOne Platinum Elite Credit Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-01",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": 69.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "SkyOne Platinum Elite Credit Card",
+        "section": "personal",
+        "rank": 14
+      }
+    ]
+  },
+  "citi at&t access": {
+    "card_name": "Citi AT&T Access",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-01",
+        "bonus_points": 100,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 250.0,
+        "min_spend_months": null,
+        "card_name": "Citi AT&T Access",
+        "section": "personal",
+        "rank": 27
+      }
+    ]
+  },
+  "american express plum card": {
+    "card_name": "American Express Plum Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-01",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 15000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Plum Card",
+        "section": "business",
+        "rank": 14
+      }
+    ]
+  },
+  "american express hilton surpass,": {
+    "card_name": "American Express Hilton Surpass,",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-03",
+        "bonus_points": 150000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Hilton Surpass,",
+        "section": "personal",
+        "rank": 11
+      }
+    ]
+  },
+  "barclays silver emirates": {
+    "card_name": "Barclays Silver Emirates",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-03",
+        "bonus_points": 50000,
+        "bonus_currency": "miles",
+        "annual_fee": 499.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Silver Emirates",
+        "section": "personal",
+        "rank": 14
+      },
+      {
+        "date": "2023-12",
+        "bonus_points": 60000,
+        "bonus_currency": "miles",
+        "annual_fee": 499.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Silver Emirates",
+        "section": "personal",
+        "rank": 14
+      }
+    ]
+  },
+  "american express hilton no annual fee,": {
+    "card_name": "American Express Hilton No Annual Fee,",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-03",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": 0.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Hilton No Annual Fee,",
+        "section": "personal",
+        "rank": 15
+      }
+    ]
+  },
+  "barclays hawaiian": {
+    "card_name": "Barclays Hawaiian",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-03",
+        "bonus_points": 60000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": 2000.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Hawaiian",
+        "section": "personal",
+        "rank": 16
+      },
+      {
+        "date": "2021-06",
+        "bonus_points": 70000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": 2000.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Hawaiian",
+        "section": "personal",
+        "rank": 20
+      },
+      {
+        "date": "2021-11",
+        "bonus_points": 80000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": 4000.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Hawaiian",
+        "section": "personal",
+        "rank": 24
+      }
+    ]
+  },
+  "american express blue cash preferred": {
+    "card_name": "American Express Blue Cash Preferred",
+    "card_ids": [
+      "amex_blue_cash_preferred"
+    ],
+    "data_points": [
+      {
+        "date": "2021-03",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Blue Cash Preferred",
+        "section": "personal",
+        "rank": 19
+      },
+      {
+        "date": "2021-11",
+        "bonus_points": 350,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Blue Cash Preferred",
+        "section": "personal",
+        "rank": 39
+      },
+      {
+        "date": "2022-01",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Blue Cash Preferred",
+        "section": "personal",
+        "rank": 24
+      },
+      {
+        "date": "2022-01",
+        "bonus_points": 350,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Blue Cash Preferred",
+        "section": "personal",
+        "rank": 34
+      },
+      {
+        "date": "2022-02",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Blue Cash Preferred",
+        "section": "personal",
+        "rank": 20
+      },
+      {
+        "date": "2022-02",
+        "bonus_points": 350,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Blue Cash Preferred",
+        "section": "personal",
+        "rank": 29
+      },
+      {
+        "date": "2022-04",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Blue Cash Preferred",
+        "section": "personal",
+        "rank": 20
+      },
+      {
+        "date": "2022-04",
+        "bonus_points": 350,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Blue Cash Preferred",
+        "section": "personal",
+        "rank": 31
+      },
+      {
+        "date": "2022-05",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Blue Cash Preferred",
+        "section": "personal",
+        "rank": 20
+      },
+      {
+        "date": "2022-05",
+        "bonus_points": 350,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Blue Cash Preferred",
+        "section": "personal",
+        "rank": 31
+      },
+      {
+        "date": "2022-06",
+        "bonus_points": 400,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Blue Cash Preferred",
+        "section": "personal",
+        "rank": 35
+      },
+      {
+        "date": "2024-06",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Blue Cash Preferred",
+        "section": "personal",
+        "rank": 32
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Blue Cash Preferred",
+        "section": "personal",
+        "rank": 43
+      }
+    ]
+  },
+  "bank of america spirit \u2018free spirit\u2019": {
+    "card_name": "Bank of America Spirit \u2018Free Spirit\u2019",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-03",
+        "bonus_points": 35000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Spirit \u2018Free Spirit\u2019",
+        "section": "personal",
+        "rank": 25
+      },
+      {
+        "date": "2022-06",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Spirit \u2018Free Spirit\u2019",
+        "section": "personal",
+        "rank": 34
+      }
+    ]
+  },
+  "capital one quicksilver": {
+    "card_name": "Capital One Quicksilver",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-03",
+        "bonus_points": 250,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 500.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Quicksilver",
+        "section": "personal",
+        "rank": 27
+      }
+    ]
+  },
+  "american express business gold": {
+    "card_name": "American Express Business Gold",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-03",
+        "bonus_points": 70000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 10000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Business Gold",
+        "section": "business",
+        "rank": 5
+      },
+      {
+        "date": "2021-06",
+        "bonus_points": 85000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 10000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Business Gold",
+        "section": "business",
+        "rank": 7
+      },
+      {
+        "date": "2024-08",
+        "bonus_points": 200000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Business Gold",
+        "section": "business",
+        "rank": 4
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 200000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Business Gold",
+        "section": "business",
+        "rank": 1
+      }
+    ]
+  },
+  "american express hilton business": {
+    "card_name": "American Express Hilton Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-03",
+        "bonus_points": 150000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Hilton Business",
+        "section": "business",
+        "rank": 11
+      },
+      {
+        "date": "2022-04",
+        "bonus_points": 130000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Hilton Business",
+        "section": "business",
+        "rank": 19
+      },
+      {
+        "date": "2026-03",
+        "bonus_points": 175000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 8000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Hilton Business",
+        "section": "business",
+        "rank": 5
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 175000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 8000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Hilton Business",
+        "section": "business",
+        "rank": 5
+      }
+    ]
+  },
+  "u.s. bank business cash rewards": {
+    "card_name": "U.S. Bank Business Cash Rewards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-03",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Business Cash Rewards",
+        "section": "business",
+        "rank": 12
+      }
+    ]
+  },
+  "american express marriott bonvoy business": {
+    "card_name": "American Express Marriott Bonvoy Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-03",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Marriott Bonvoy Business",
+        "section": "business",
+        "rank": 14
+      },
+      {
+        "date": "2021-04",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Marriott Bonvoy Business",
+        "section": "business",
+        "rank": 12
+      },
+      {
+        "date": "2021-09",
+        "bonus_points": 125000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Marriott Bonvoy Business",
+        "section": "business",
+        "rank": 15
+      }
+    ]
+  },
+  "chase sapphire reserve": {
+    "card_name": "Chase Sapphire Reserve",
+    "card_ids": [
+      "chase_sapphire_reserve"
+    ],
+    "data_points": [
+      {
+        "date": "2021-04",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Sapphire Reserve",
+        "section": "personal",
+        "rank": 5
+      },
+      {
+        "date": "2022-06",
+        "bonus_points": 70000,
+        "bonus_currency": "points",
+        "annual_fee": 550.0,
+        "min_spend": 4000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Sapphire Reserve",
+        "section": "personal",
+        "rank": 1
+      },
+      {
+        "date": "2025-07",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": 795.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Sapphire Reserve",
+        "section": "personal",
+        "rank": 1
+      },
+      {
+        "date": "2025-11",
+        "bonus_points": 125000,
+        "bonus_currency": "points",
+        "annual_fee": 795.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Sapphire Reserve",
+        "section": "personal",
+        "rank": 1
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 125000,
+        "bonus_currency": "points",
+        "annual_fee": 795.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Sapphire Reserve",
+        "section": "personal",
+        "rank": 1
+      }
+    ]
+  },
+  "american express delta gold": {
+    "card_name": "American Express Delta Gold",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-04",
+        "bonus_points": 90000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Delta Gold",
+        "section": "personal",
+        "rank": 15
+      },
+      {
+        "date": "2022-04",
+        "bonus_points": 50000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Delta Gold",
+        "section": "personal",
+        "rank": 28
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 50000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Delta Gold",
+        "section": "personal",
+        "rank": 42
+      }
+    ]
+  },
+  "fnbo best western rewards": {
+    "card_name": "FNBO Best Western Rewards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-04",
+        "bonus_points": 80000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "FNBO Best Western Rewards",
+        "section": "personal",
+        "rank": 19
+      }
+    ]
+  },
+  "bank of america business cash rewards": {
+    "card_name": "Bank of America Business Cash Rewards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-04",
+        "bonus_points": 750,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Business Cash Rewards",
+        "section": "business",
+        "rank": 7
+      }
+    ]
+  },
+  "chase united quest card": {
+    "card_name": "Chase United Quest Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-06",
+        "bonus_points": 100000,
+        "bonus_currency": "miles",
+        "annual_fee": 250.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase United Quest Card",
+        "section": "personal",
+        "rank": 6
+      },
+      {
+        "date": "2025-05",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase United Quest Card",
+        "section": "personal",
+        "rank": 8
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase United Quest Card",
+        "section": "personal",
+        "rank": 14
+      }
+    ]
+  },
+  "u.s. bank altitude connect": {
+    "card_name": "U.S. Bank Altitude Connect",
+    "card_ids": [
+      "us_bank_altitude_connect"
+    ],
+    "data_points": [
+      {
+        "date": "2021-06",
+        "bonus_points": 50000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Altitude Connect",
+        "section": "personal",
+        "rank": 8
+      },
+      {
+        "date": "2022-02",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Altitude Connect",
+        "section": "personal",
+        "rank": 5
+      }
+    ]
+  },
+  "barclays choice": {
+    "card_name": "Barclays Choice",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-06",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Choice",
+        "section": "personal",
+        "rank": 14
+      }
+    ]
+  },
+  "disney premier": {
+    "card_name": "Disney Premier",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-06",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": 49.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Disney Premier",
+        "section": "personal",
+        "rank": 35
+      },
+      {
+        "date": "2023-10",
+        "bonus_points": 400,
+        "bonus_currency": "$",
+        "annual_fee": 49.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Disney Premier",
+        "section": "personal",
+        "rank": 37
+      }
+    ]
+  },
+  "american express business platinum": {
+    "card_name": "American Express Business Platinum",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-06",
+        "bonus_points": 150000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Business Platinum",
+        "section": "business",
+        "rank": 2
+      },
+      {
+        "date": "2024-11",
+        "bonus_points": 250000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Business Platinum",
+        "section": "business",
+        "rank": 1
+      },
+      {
+        "date": "2025-11",
+        "bonus_points": 200000,
+        "bonus_currency": "points",
+        "annual_fee": 895.0,
+        "min_spend": 20000.0,
+        "min_spend_months": 3,
+        "card_name": "American Express Business Platinum",
+        "section": "business",
+        "rank": 4
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 200000,
+        "bonus_currency": "points",
+        "annual_fee": 895.0,
+        "min_spend": 20000.0,
+        "min_spend_months": 3,
+        "card_name": "American Express Business Platinum",
+        "section": "business",
+        "rank": 4
+      }
+    ]
+  },
+  "hsbc fusion business": {
+    "card_name": "HSBC Fusion Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-06",
+        "bonus_points": 50000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 10000.0,
+        "min_spend_months": null,
+        "card_name": "HSBC Fusion Business",
+        "section": "business",
+        "rank": 15
+      }
+    ]
+  },
+  "american express platinum schwab/morgan stanley": {
+    "card_name": "American Express Platinum Schwab/Morgan Stanley",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-08",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Platinum Schwab/Morgan Stanley",
+        "section": "personal",
+        "rank": 2
+      }
+    ]
+  },
+  "barclays wyndham earner+ rewards": {
+    "card_name": "Barclays Wyndham Earner+ Rewards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-08",
+        "bonus_points": 90000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 2000.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Wyndham Earner+ Rewards",
+        "section": "personal",
+        "rank": 9
+      },
+      {
+        "date": "2023-05",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Wyndham Earner+ Rewards",
+        "section": "personal",
+        "rank": 13
+      },
+      {
+        "date": "2025-03",
+        "bonus_points": 90000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Wyndham Earner+ Rewards",
+        "section": "personal",
+        "rank": 13
+      }
+    ]
+  },
+  "chase southwest": {
+    "card_name": "Chase Southwest",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-08",
+        "bonus_points": 65000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": 2000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Southwest",
+        "section": "personal",
+        "rank": 13
+      },
+      {
+        "date": "2021-11",
+        "bonus_points": 100000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": 2000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Southwest",
+        "section": "personal",
+        "rank": 10
+      },
+      {
+        "date": "2022-04",
+        "bonus_points": 30000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Southwest",
+        "section": "personal",
+        "rank": 5
+      },
+      {
+        "date": "2022-06",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Southwest",
+        "section": "personal",
+        "rank": 8
+      },
+      {
+        "date": "2023-05",
+        "bonus_points": 30000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 4000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Southwest",
+        "section": "personal",
+        "rank": 14
+      },
+      {
+        "date": "2023-08",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Southwest",
+        "section": "personal",
+        "rank": 12
+      },
+      {
+        "date": "2023-12",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Southwest",
+        "section": "personal",
+        "rank": 9
+      }
+    ]
+  },
+  "bank of america amtrak": {
+    "card_name": "Bank of America Amtrak",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-08",
+        "bonus_points": 50000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Amtrak",
+        "section": "personal",
+        "rank": 18
+      }
+    ]
+  },
+  "fremont bank personal world mastercard": {
+    "card_name": "Fremont Bank Personal World Mastercard",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-08",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Fremont Bank Personal World Mastercard",
+        "section": "personal",
+        "rank": 19
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Fremont Bank Personal World Mastercard",
+        "section": "personal",
+        "rank": 32
+      }
+    ]
+  },
+  "wescom credit union": {
+    "card_name": "Wescom Credit Union",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-08",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 2500.0,
+        "min_spend_months": null,
+        "card_name": "Wescom Credit Union",
+        "section": "personal",
+        "rank": 27
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 2500.0,
+        "min_spend_months": null,
+        "card_name": "Wescom Credit Union",
+        "section": "personal",
+        "rank": 34
+      }
+    ]
+  },
+  "citi custom cash": {
+    "card_name": "Citi Custom Cash",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-08",
+        "bonus_points": 20000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 750.0,
+        "min_spend_months": null,
+        "card_name": "Citi Custom Cash",
+        "section": "personal",
+        "rank": 41
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 20000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 1500.0,
+        "min_spend_months": null,
+        "card_name": "Citi Custom Cash",
+        "section": "personal",
+        "rank": 47
+      }
+    ]
+  },
+  "chase united business": {
+    "card_name": "Chase United Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-08",
+        "bonus_points": 150000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": 20000.0,
+        "min_spend_months": null,
+        "card_name": "Chase United Business",
+        "section": "business",
+        "rank": 6
+      }
+    ]
+  },
+  "barclays wyndham earner business rewards": {
+    "card_name": "Barclays Wyndham Earner Business Rewards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-08",
+        "bonus_points": 90000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Wyndham Earner Business Rewards",
+        "section": "business",
+        "rank": 9
+      }
+    ]
+  },
+  "chase southwest business performance 80,000/": {
+    "card_name": "Chase Southwest Business Performance 80,000/",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-08",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 25000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Southwest Business Performance 80,000/",
+        "section": "business",
+        "rank": 13
+      }
+    ]
+  },
+  "u.s. bank triple cash rewards": {
+    "card_name": "U.S. Bank Triple Cash Rewards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-08",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Triple Cash Rewards",
+        "section": "business",
+        "rank": 17
+      },
+      {
+        "date": "2024-07",
+        "bonus_points": 750,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 6000.0,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Triple Cash Rewards",
+        "section": "business",
+        "rank": 18
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 750,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 6000.0,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Triple Cash Rewards",
+        "section": "business",
+        "rank": 23
+      }
+    ]
+  },
+  "1st source bank smart business rewards": {
+    "card_name": "1st Source Bank Smart Business Rewards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-08",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 500.0,
+        "min_spend_months": null,
+        "card_name": "1st Source Bank Smart Business Rewards",
+        "section": "business",
+        "rank": 21
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 500.0,
+        "min_spend_months": null,
+        "card_name": "1st Source Bank Smart Business Rewards",
+        "section": "business",
+        "rank": 29
+      }
+    ]
+  },
+  "barclays frontier": {
+    "card_name": "Barclays Frontier",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-09",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Frontier",
+        "section": "personal",
+        "rank": 45
+      },
+      {
+        "date": "2025-01",
+        "bonus_points": 100000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Frontier",
+        "section": "personal",
+        "rank": 2
+      }
+    ]
+  },
+  "union bank ca, or, wa": {
+    "card_name": "Union Bank CA, OR, WA",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-09",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Union Bank CA, OR, WA",
+        "section": "business",
+        "rank": 20
+      }
+    ]
+  },
+  "huntington business voice": {
+    "card_name": "Huntington Business Voice",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-09",
+        "bonus_points": 150,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Huntington Business Voice",
+        "section": "business",
+        "rank": 21
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 150,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Huntington Business Voice",
+        "section": "business",
+        "rank": 28
+      }
+    ]
+  },
+  "capital one venture x": {
+    "card_name": "Capital One Venture X",
+    "card_ids": [
+      "capital_one_venture_x"
+    ],
+    "data_points": [
+      {
+        "date": "2021-11",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": 395.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Capital One Venture X",
+        "section": "personal",
+        "rank": 4
+      }
+    ]
+  },
+  "american express green": {
+    "card_name": "American Express Green",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-11",
+        "bonus_points": 50000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Green",
+        "section": "personal",
+        "rank": 8
+      },
+      {
+        "date": "2023-05",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": 150.0,
+        "min_spend": 3000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Green",
+        "section": "personal",
+        "rank": 6
+      }
+    ]
+  },
+  "bank of america alaska or": {
+    "card_name": "Bank of America Alaska or",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-11",
+        "bonus_points": 67000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Alaska or",
+        "section": "personal",
+        "rank": 14
+      }
+    ]
+  },
+  "cardless boston celtic": {
+    "card_name": "Cardless Boston Celtic",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-11",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 2500.0,
+        "min_spend_months": null,
+        "card_name": "Cardless Boston Celtic",
+        "section": "personal",
+        "rank": 30
+      }
+    ]
+  },
+  "psecu": {
+    "card_name": "PSECU",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-11",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 900.0,
+        "min_spend_months": null,
+        "card_name": "PSECU",
+        "section": "personal",
+        "rank": 31
+      }
+    ]
+  },
+  "bank of america virgin atlantic": {
+    "card_name": "Bank of America Virgin Atlantic",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-11",
+        "bonus_points": 65000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Virgin Atlantic",
+        "section": "personal",
+        "rank": 37
+      }
+    ]
+  },
+  "barclays upromise": {
+    "card_name": "Barclays Upromise",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-11",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 500.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Upromise",
+        "section": "personal",
+        "rank": 47
+      },
+      {
+        "date": "2022-04",
+        "bonus_points": 100,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 500.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Upromise",
+        "section": "personal",
+        "rank": 40
+      },
+      {
+        "date": "2023-05",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 500.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Upromise",
+        "section": "personal",
+        "rank": 47
+      },
+      {
+        "date": "2023-12",
+        "bonus_points": 100,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 500.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Upromise",
+        "section": "personal",
+        "rank": 39
+      },
+      {
+        "date": "2025-12",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Upromise",
+        "section": "personal",
+        "rank": 52
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Upromise",
+        "section": "personal",
+        "rank": 55
+      }
+    ]
+  },
+  "sallie mae (accelerate & evolve)": {
+    "card_name": "Sallie Mae (Accelerate & Evolve)",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-11",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Sallie Mae (Accelerate & Evolve)",
+        "section": "personal",
+        "rank": 50
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Sallie Mae (Accelerate & Evolve)",
+        "section": "personal",
+        "rank": 50
+      }
+    ]
+  },
+  "chase world of hyatt business card": {
+    "card_name": "Chase World of Hyatt Business Card",
+    "card_ids": [
+      "chase_world_of_hyatt"
+    ],
+    "data_points": [
+      {
+        "date": "2021-11",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": 199.0,
+        "min_spend": 7500.0,
+        "min_spend_months": null,
+        "card_name": "Chase World of Hyatt Business Card",
+        "section": "business",
+        "rank": 6
+      },
+      {
+        "date": "2025-02",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase World Of Hyatt Business Card",
+        "section": "business",
+        "rank": 8
+      }
+    ]
+  },
+  "fnbo evergreen business card": {
+    "card_name": "FNBO Evergreen Business Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2021-11",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "FNBO Evergreen Business Card",
+        "section": "business",
+        "rank": 21
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "FNBO Evergreen Business Card",
+        "section": "business",
+        "rank": 30
+      }
+    ]
+  },
+  "chase united club infinite card": {
+    "card_name": "Chase United Club Infinite Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-01",
+        "bonus_points": 100000,
+        "bonus_currency": "miles",
+        "annual_fee": 525.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase United Club Infinite Card",
+        "section": "personal",
+        "rank": 18
+      }
+    ]
+  },
+  "capital one ventureone": {
+    "card_name": "Capital One VentureOne",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-01",
+        "bonus_points": 40000,
+        "bonus_currency": "points",
+        "annual_fee": 0.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Capital One VentureOne",
+        "section": "personal",
+        "rank": 27
+      }
+    ]
+  },
+  "chase freedom flex/chase freedom unlimited": {
+    "card_name": "Chase Freedom Flex/Chase Freedom Unlimited",
+    "card_ids": [
+      "chase_freedom_unlimited"
+    ],
+    "data_points": [
+      {
+        "date": "2022-01",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 500.0,
+        "min_spend_months": null,
+        "card_name": "Chase Freedom Flex/Chase Freedom Unlimited",
+        "section": "personal",
+        "rank": 38
+      }
+    ]
+  },
+  "american express business delta": {
+    "card_name": "American Express Business Delta",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-01",
+        "bonus_points": 70000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Business Delta",
+        "section": "business",
+        "rank": 8
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 70000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Business Delta",
+        "section": "business",
+        "rank": 17
+      }
+    ]
+  },
+  "gesa credit union cash rewards card with": {
+    "card_name": "Gesa Credit Union Cash Rewards Card With",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-02",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "Gesa Credit Union Cash Rewards Card With",
+        "section": "personal",
+        "rank": 35
+      }
+    ]
+  },
+  "capital one business spark cash plus": {
+    "card_name": "Capital One Business Spark Cash Plus",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-02",
+        "bonus_points": 3000,
+        "bonus_currency": "points",
+        "annual_fee": 150.0,
+        "min_spend": 50000.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Business Spark Cash Plus",
+        "section": "business",
+        "rank": 5
+      },
+      {
+        "date": "2024-09",
+        "bonus_points": 2000,
+        "bonus_currency": "points",
+        "annual_fee": 150.0,
+        "min_spend": 30000.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Business Spark Cash Plus",
+        "section": "business",
+        "rank": 8
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 2000,
+        "bonus_currency": "points",
+        "annual_fee": 150.0,
+        "min_spend": 30000.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Business Spark Cash Plus",
+        "section": "business",
+        "rank": 8
+      }
+    ]
+  },
+  "chase united business card": {
+    "card_name": "Chase United Business Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-02",
+        "bonus_points": 150000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": 20000.0,
+        "min_spend_months": null,
+        "card_name": "Chase United Business Card",
+        "section": "business",
+        "rank": 7
+      }
+    ]
+  },
+  "u.s. bank business leverage up to": {
+    "card_name": "U.S. Bank Business Leverage Up To",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-02",
+        "bonus_points": 900,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Business Leverage Up To",
+        "section": "business",
+        "rank": 8
+      }
+    ]
+  },
+  "chase united club infinite": {
+    "card_name": "Chase United Club Infinite",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-04",
+        "bonus_points": 120000,
+        "bonus_currency": "miles",
+        "annual_fee": 525.0,
+        "min_spend": 6000.0,
+        "min_spend_months": null,
+        "card_name": "Chase United Club Infinite",
+        "section": "personal",
+        "rank": 10
+      }
+    ]
+  },
+  "american express hilton surpass": {
+    "card_name": "American Express Hilton Surpass",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-04",
+        "bonus_points": 130000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Hilton Surpass",
+        "section": "personal",
+        "rank": 13
+      }
+    ]
+  },
+  "chase marriott boundless": {
+    "card_name": "Chase Marriott Boundless",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-04",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Marriott Boundless",
+        "section": "personal",
+        "rank": 17
+      },
+      {
+        "date": "2025-02",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Marriott Boundless",
+        "section": "personal",
+        "rank": 11
+      }
+    ]
+  },
+  "paceline credit card": {
+    "card_name": "Paceline Credit Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-04",
+        "bonus_points": 429,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Paceline Credit Card",
+        "section": "personal",
+        "rank": 27
+      }
+    ]
+  },
+  "cardless new orleans pelicans": {
+    "card_name": "Cardless New Orleans Pelicans",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-04",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Cardless New Orleans Pelicans",
+        "section": "personal",
+        "rank": 33
+      }
+    ]
+  },
+  "sofi": {
+    "card_name": "SoFi",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-04",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 1500.0,
+        "min_spend_months": null,
+        "card_name": "SoFi",
+        "section": "personal",
+        "rank": 45
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 1500.0,
+        "min_spend_months": null,
+        "card_name": "SoFi",
+        "section": "personal",
+        "rank": 51
+      }
+    ]
+  },
+  "fidelity 2% card": {
+    "card_name": "Fidelity 2% Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-05",
+        "bonus_points": 150,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 1500.0,
+        "min_spend_months": null,
+        "card_name": "Fidelity 2% Card",
+        "section": "personal",
+        "rank": 40
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 150,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 1500.0,
+        "min_spend_months": null,
+        "card_name": "Fidelity 2% Card",
+        "section": "personal",
+        "rank": 49
+      }
+    ]
+  },
+  "barclays business aviator": {
+    "card_name": "Barclays Business Aviator",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-05",
+        "bonus_points": 80000,
+        "bonus_currency": "miles",
+        "annual_fee": 95.0,
+        "min_spend": 2000.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Business Aviator",
+        "section": "business",
+        "rank": 5
+      }
+    ]
+  },
+  "barclays business jetblue": {
+    "card_name": "Barclays Business JetBlue",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-05",
+        "bonus_points": 80000,
+        "bonus_currency": "miles",
+        "annual_fee": 99.0,
+        "min_spend": 2000.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Business JetBlue",
+        "section": "business",
+        "rank": 6
+      }
+    ]
+  },
+  "barclays business hawaiian": {
+    "card_name": "Barclays Business Hawaiian",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-05",
+        "bonus_points": 80000,
+        "bonus_currency": "miles",
+        "annual_fee": 99.0,
+        "min_spend": 2000.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Business Hawaiian",
+        "section": "business",
+        "rank": 7
+      }
+    ]
+  },
+  "citi / aadvantage platinum select": {
+    "card_name": "Citi / AAdvantage Platinum Select",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-06",
+        "bonus_points": 75000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": 3500.0,
+        "min_spend_months": null,
+        "card_name": "Citi / AAdvantage Platinum Select",
+        "section": "personal",
+        "rank": 7
+      },
+      {
+        "date": "2025-11",
+        "bonus_points": 80000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Citi / AAdvantage Platinum Select",
+        "section": "personal",
+        "rank": 17
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 80000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Citi / AAdvantage Platinum Select",
+        "section": "personal",
+        "rank": 17
+      }
+    ]
+  },
+  "american express hilton honors card no annual fee card": {
+    "card_name": "American Express Hilton Honors Card No Annual Fee Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-06",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": 0.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Hilton Honors Card No Annual Fee Card",
+        "section": "personal",
+        "rank": 20
+      },
+      {
+        "date": "2023-05",
+        "bonus_points": 80000,
+        "bonus_currency": "points",
+        "annual_fee": 0.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Hilton Honors Card No Annual Fee Card",
+        "section": "personal",
+        "rank": 25
+      }
+    ]
+  },
+  "citi sears/syw": {
+    "card_name": "Citi Sears/SYW",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-06",
+        "bonus_points": 225,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 1500.0,
+        "min_spend_months": null,
+        "card_name": "Citi Sears/SYW",
+        "section": "personal",
+        "rank": 25
+      }
+    ]
+  },
+  "paypal card": {
+    "card_name": "Paypal Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-06",
+        "bonus_points": 100,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 500.0,
+        "min_spend_months": null,
+        "card_name": "Paypal Card",
+        "section": "personal",
+        "rank": 45
+      },
+      {
+        "date": "2022-10",
+        "bonus_points": 150,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 500.0,
+        "min_spend_months": null,
+        "card_name": "Paypal Card",
+        "section": "personal",
+        "rank": 43
+      }
+    ]
+  },
+  "capital on tap": {
+    "card_name": "Capital On Tap",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-06",
+        "bonus_points": 750,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Capital On Tap",
+        "section": "business",
+        "rank": 16
+      }
+    ]
+  },
+  "chase ihg rewards premier card": {
+    "card_name": "Chase IHG Rewards Premier Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-07",
+        "bonus_points": 140000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase IHG Rewards Premier Card",
+        "section": "personal",
+        "rank": 13
+      },
+      {
+        "date": "2026-02",
+        "bonus_points": 175000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase IHG Rewards Premier Card",
+        "section": "personal",
+        "rank": 10
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 175000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase IHG Rewards Premier Card",
+        "section": "personal",
+        "rank": 11
+      }
+    ]
+  },
+  "barclays hawaiian airlines": {
+    "card_name": "Barclays Hawaiian Airlines",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-10",
+        "bonus_points": 70000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Hawaiian Airlines",
+        "section": "personal",
+        "rank": 11
+      }
+    ]
+  },
+  "wells fargo active cash": {
+    "card_name": "Wells Fargo Active Cash",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-10",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Wells Fargo Active Cash",
+        "section": "personal",
+        "rank": 21
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 1500.0,
+        "min_spend_months": 6,
+        "card_name": "Wells Fargo Active Cash",
+        "section": "personal",
+        "rank": 38
+      }
+    ]
+  },
+  "wells fargo autograph": {
+    "card_name": "Wells Fargo Autograph",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-10",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 1500.0,
+        "min_spend_months": null,
+        "card_name": "Wells Fargo Autograph",
+        "section": "personal",
+        "rank": 31
+      }
+    ]
+  },
+  "american express blue cash everyday": {
+    "card_name": "American Express Blue Cash Everyday",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-10",
+        "bonus_points": 250,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 2000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Blue Cash Everyday",
+        "section": "personal",
+        "rank": 32
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 250,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 2000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Blue Cash Everyday",
+        "section": "personal",
+        "rank": 44
+      }
+    ]
+  },
+  "bank of america personal unlimited cash rewards": {
+    "card_name": "Bank of America Personal Unlimited Cash Rewards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-10",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Bank of America Personal Unlimited Cash Rewards",
+        "section": "personal",
+        "rank": 33
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Bank of America Personal Unlimited Cash Rewards",
+        "section": "personal",
+        "rank": 45
+      }
+    ]
+  },
+  "citizens bank": {
+    "card_name": "Citizens Bank",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-10",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 500.0,
+        "min_spend_months": null,
+        "card_name": "Citizens Bank",
+        "section": "personal",
+        "rank": 48
+      }
+    ]
+  },
+  "apple card": {
+    "card_name": "Apple\u00a0 Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-10",
+        "bonus_points": 100,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Apple\u00a0 Card",
+        "section": "personal",
+        "rank": 49
+      }
+    ]
+  },
+  "barclays business aviator card with": {
+    "card_name": "Barclays Business Aviator Card With",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-10",
+        "bonus_points": 70000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Business Aviator Card With",
+        "section": "business",
+        "rank": 9
+      }
+    ]
+  },
+  "bank of america business unlimited cash rewards": {
+    "card_name": "Bank of America Business Unlimited Cash Rewards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2022-10",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "Bank of America Business Unlimited Cash Rewards",
+        "section": "business",
+        "rank": 11
+      },
+      {
+        "date": "2026-01",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "Bank of America Business Unlimited Cash Rewards",
+        "section": "business",
+        "rank": 13
+      }
+    ]
+  },
+  "barclays lufthansa miles & more": {
+    "card_name": "Barclays Lufthansa Miles & More",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-05",
+        "bonus_points": 80000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Lufthansa Miles & More",
+        "section": "personal",
+        "rank": 9
+      },
+      {
+        "date": "2023-10",
+        "bonus_points": 100000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Lufthansa Miles & More",
+        "section": "personal",
+        "rank": 8
+      },
+      {
+        "date": "2024-10",
+        "bonus_points": 80000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Lufthansa Miles & More",
+        "section": "personal",
+        "rank": 10
+      }
+    ]
+  },
+  "bank of america air france/klm flyingblue credit card": {
+    "card_name": "Bank of America Air France/KLM FlyingBlue Credit Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-05",
+        "bonus_points": 70000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Air France/KLM FlyingBlue Credit Card",
+        "section": "personal",
+        "rank": 12
+      }
+    ]
+  },
+  "chase instacart": {
+    "card_name": "Chase Instacart",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-05",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Instacart",
+        "section": "personal",
+        "rank": 42
+      },
+      {
+        "date": "2023-12",
+        "bonus_points": 250,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Instacart",
+        "section": "personal",
+        "rank": 17
+      }
+    ]
+  },
+  "amazon store card": {
+    "card_name": "Amazon Store Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-05",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Amazon Store Card",
+        "section": "personal",
+        "rank": 48
+      }
+    ]
+  },
+  "citi at&t points plus": {
+    "card_name": "Citi AT&T Points Plus",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-05",
+        "bonus_points": 100,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Citi AT&T Points Plus",
+        "section": "personal",
+        "rank": 55
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 100,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Citi AT&T Points Plus",
+        "section": "personal",
+        "rank": 54
+      }
+    ]
+  },
+  "american express business platinum 150,000-": {
+    "card_name": "American Express Business Platinum 150,000-",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-05",
+        "bonus_points": 170000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Business Platinum 150,000-",
+        "section": "business",
+        "rank": 1
+      }
+    ]
+  },
+  "bank of america business customized cash rewards": {
+    "card_name": "Bank of America Business Customized Cash Rewards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-05",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Bank of America Business Customized Cash Rewards",
+        "section": "business",
+        "rank": 8
+      }
+    ]
+  },
+  "american express hilton honors business card": {
+    "card_name": "American Express Hilton Honors Business Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-05",
+        "bonus_points": 150000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Hilton Honors Business Card",
+        "section": "business",
+        "rank": 13
+      }
+    ]
+  },
+  "barclay aviator red": {
+    "card_name": "Barclay Aviator Red",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-06",
+        "bonus_points": 70000,
+        "bonus_currency": "miles",
+        "annual_fee": 99.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclay Aviator Red",
+        "section": "personal",
+        "rank": 8
+      }
+    ]
+  },
+  "bank of america premium rewards elite": {
+    "card_name": "Bank of America Premium Rewards Elite",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-08",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": 550.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Premium Rewards Elite",
+        "section": "personal",
+        "rank": 11
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": 550.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Premium Rewards Elite",
+        "section": "personal",
+        "rank": 21
+      }
+    ]
+  },
+  "chase southwest business premier": {
+    "card_name": "Chase Southwest Business Premier",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-08",
+        "bonus_points": 120000,
+        "bonus_currency": "points",
+        "annual_fee": 99.0,
+        "min_spend": 3000.0,
+        "min_spend_months": 3,
+        "card_name": "Chase Southwest Business Premier",
+        "section": "business",
+        "rank": 7
+      }
+    ]
+  },
+  "barclays aviator red": {
+    "card_name": "Barclays Aviator Red",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-10",
+        "bonus_points": 75000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Aviator Red",
+        "section": "personal",
+        "rank": 5
+      },
+      {
+        "date": "2024-04",
+        "bonus_points": 70000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Aviator Red",
+        "section": "personal",
+        "rank": 5
+      }
+    ]
+  },
+  "capital one spark business cash select": {
+    "card_name": "Capital One Spark Business Cash Select",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-10",
+        "bonus_points": 750,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 6000.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Spark Business Cash Select",
+        "section": "business",
+        "rank": 6
+      }
+    ]
+  },
+  "capital one spark business miles select": {
+    "card_name": "Capital One Spark Business Miles Select",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-10",
+        "bonus_points": 50000,
+        "bonus_currency": "miles",
+        "annual_fee": 0.0,
+        "min_spend": 4500.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Spark Business Miles Select",
+        "section": "business",
+        "rank": 7
+      }
+    ]
+  },
+  "wells fargo autograph 30,000/": {
+    "card_name": "Wells Fargo Autograph 30,000/",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-12",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 1500.0,
+        "min_spend_months": null,
+        "card_name": "Wells Fargo Autograph 30,000/",
+        "section": "personal",
+        "rank": 16
+      }
+    ]
+  },
+  "chase amazon visa card": {
+    "card_name": "Chase Amazon Visa Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-12",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Amazon Visa Card",
+        "section": "personal",
+        "rank": 34
+      }
+    ]
+  },
+  "citi american airlines": {
+    "card_name": "Citi American Airlines",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2023-12",
+        "bonus_points": 75000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Citi American Airlines",
+        "section": "business",
+        "rank": 19
+      }
+    ]
+  },
+  "chase marriott bonvoy boundless five free night certificates bonus (up to": {
+    "card_name": "Chase Marriott Bonvoy Boundless FIVE Free Night Certificates Bonus (Up To",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-02",
+        "bonus_points": 50000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Marriott Bonvoy Boundless FIVE Free Night Certificates Bonus (Up To",
+        "section": "personal",
+        "rank": 6
+      }
+    ]
+  },
+  "u.s. bank shopper cash rewards": {
+    "card_name": "U.S. Bank Shopper Cash Rewards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-02",
+        "bonus_points": 250,
+        "bonus_currency": "$",
+        "annual_fee": 95.0,
+        "min_spend": 2000.0,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Shopper Cash Rewards",
+        "section": "personal",
+        "rank": 21
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 250,
+        "bonus_currency": "$",
+        "annual_fee": 95.0,
+        "min_spend": 2000.0,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Shopper Cash Rewards",
+        "section": "personal",
+        "rank": 39
+      }
+    ]
+  },
+  "capital one venture x business 150,000-300,000": {
+    "card_name": "Capital One Venture X Business 150,000-300,000",
+    "card_ids": [
+      "capital_one_venture_x"
+    ],
+    "data_points": [
+      {
+        "date": "2024-02",
+        "bonus_points": 300000,
+        "bonus_currency": "points",
+        "annual_fee": 395.0,
+        "min_spend": 20000.0,
+        "min_spend_months": 3,
+        "card_name": "Capital One Venture X Business 150,000-300,000",
+        "section": "business",
+        "rank": 1
+      }
+    ]
+  },
+  "capital one spark cash plus": {
+    "card_name": "Capital One Spark Cash Plus",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-02",
+        "bonus_points": 3000,
+        "bonus_currency": "points",
+        "annual_fee": 150.0,
+        "min_spend": 20000.0,
+        "min_spend_months": 3,
+        "card_name": "Capital One Spark Cash Plus",
+        "section": "business",
+        "rank": 2
+      }
+    ]
+  },
+  "barclays wyndham": {
+    "card_name": "Barclays Wyndham",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-03",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": 75.0,
+        "min_spend": 2000.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Wyndham",
+        "section": "personal",
+        "rank": 7
+      }
+    ]
+  },
+  "fnbo amtrak credit card": {
+    "card_name": "FNBO Amtrak Credit Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-03",
+        "bonus_points": 40000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "FNBO Amtrak Credit Card",
+        "section": "personal",
+        "rank": 19
+      }
+    ]
+  },
+  "american express marriott bonvoy business five free night (50k points) signup bonus": {
+    "card_name": "American Express Marriott Bonvoy Business Five Free Night (50k Points) Signup Bonus",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-03",
+        "bonus_points": 50000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Marriott Bonvoy Business Five Free Night (50k Points) Signup Bonus",
+        "section": "business",
+        "rank": 2
+      }
+    ]
+  },
+  "barclays wyndham business": {
+    "card_name": "Barclays Wyndham Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-03",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": 15000.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Wyndham Business",
+        "section": "business",
+        "rank": 12
+      }
+    ]
+  },
+  "bank of america alaska airlines business card": {
+    "card_name": "Bank of America Alaska Airlines Business Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-03",
+        "bonus_points": 75000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Alaska Airlines Business Card",
+        "section": "business",
+        "rank": 17
+      },
+      {
+        "date": "2025-02",
+        "bonus_points": 70000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Alaska Airlines Business Card",
+        "section": "business",
+        "rank": 12
+      }
+    ]
+  },
+  "chase ihg premier business": {
+    "card_name": "Chase IHG Premier Business",
+    "card_ids": [
+      "chase_ihg_premier"
+    ],
+    "data_points": [
+      {
+        "date": "2024-04",
+        "bonus_points": 175000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase IHG Premier Business",
+        "section": "business",
+        "rank": 18
+      },
+      {
+        "date": "2024-08",
+        "bonus_points": 200000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase IHG Premier Business",
+        "section": "business",
+        "rank": 15
+      }
+    ]
+  },
+  "bank of america sonesta": {
+    "card_name": "Bank of America Sonesta",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-06",
+        "bonus_points": 125000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Sonesta",
+        "section": "personal",
+        "rank": 7
+      }
+    ]
+  },
+  "citi strata": {
+    "card_name": "Citi Strata",
+    "card_ids": [
+      "citi_strata_premier"
+    ],
+    "data_points": [
+      {
+        "date": "2024-06",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 4000.0,
+        "min_spend_months": null,
+        "card_name": "Citi Strata",
+        "section": "personal",
+        "rank": 8
+      }
+    ]
+  },
+  "american express hilton increased bonuses 175k points/130k points + free night certificate": {
+    "card_name": "American Express Hilton Increased Bonuses 175k Points/130k Points + Free Night Certificate",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-06",
+        "bonus_points": 175000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Hilton Increased Bonuses 175k Points/130k Points + Free Night Certificate",
+        "section": "personal",
+        "rank": 11
+      }
+    ]
+  },
+  "chase british airways": {
+    "card_name": "Chase British Airways",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-06",
+        "bonus_points": 85000,
+        "bonus_currency": "miles",
+        "annual_fee": 95.0,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Chase British Airways",
+        "section": "personal",
+        "rank": 14
+      },
+      {
+        "date": "2024-10",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 20000.0,
+        "min_spend_months": null,
+        "card_name": "Chase British Airways",
+        "section": "personal",
+        "rank": 3
+      },
+      {
+        "date": "2026-02",
+        "bonus_points": 90000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase British Airways",
+        "section": "personal",
+        "rank": 22
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 90000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase British Airways",
+        "section": "personal",
+        "rank": 25
+      }
+    ]
+  },
+  "citi aadvantage executive": {
+    "card_name": "Citi AAdvantage Executive",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-06",
+        "bonus_points": 100000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Citi AAdvantage Executive",
+        "section": "personal",
+        "rank": 15
+      },
+      {
+        "date": "2025-12",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": 595.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Citi AAdvantage Executive",
+        "section": "personal",
+        "rank": 16
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": 595.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Citi AAdvantage Executive",
+        "section": "personal",
+        "rank": 19
+      }
+    ]
+  },
+  "chase aeroplan": {
+    "card_name": "Chase Aeroplan",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-06",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 20000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Aeroplan",
+        "section": "personal",
+        "rank": 33
+      },
+      {
+        "date": "2025-11",
+        "bonus_points": 85000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": 4000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Aeroplan",
+        "section": "personal",
+        "rank": 25
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 85000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 4000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Aeroplan",
+        "section": "personal",
+        "rank": 24
+      }
+    ]
+  },
+  "u.s. bank business credit card": {
+    "card_name": "U.S. Bank Business Credit Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-06",
+        "bonus_points": 900,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "U.S. Bank Business Credit Card",
+        "section": "business",
+        "rank": 3
+      }
+    ]
+  },
+  "bank of america travel/cash rewards cards": {
+    "card_name": "Bank of America Travel/Cash Rewards Cards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-06",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Bank of America Travel/Cash Rewards Cards",
+        "section": "business",
+        "rank": 17
+      }
+    ]
+  },
+  "regions bank": {
+    "card_name": "Regions Bank",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-06",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Regions Bank",
+        "section": "business",
+        "rank": 23
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Regions Bank",
+        "section": "personal",
+        "rank": 53
+      }
+    ]
+  },
+  "wells fargo expedia one key": {
+    "card_name": "Wells Fargo Expedia One Key",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-08",
+        "bonus_points": 600,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Wells Fargo Expedia One Key",
+        "section": "personal",
+        "rank": 11
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 600,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Wells Fargo Expedia One Key",
+        "section": "personal",
+        "rank": 29
+      }
+    ]
+  },
+  "discover it": {
+    "card_name": "Discover it",
+    "card_ids": [
+      "discover_it"
+    ],
+    "data_points": [
+      {
+        "date": "2024-08",
+        "bonus_points": 100,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 1500.0,
+        "min_spend_months": null,
+        "card_name": "Discover it",
+        "section": "personal",
+        "rank": 27
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 100,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 1500.0,
+        "min_spend_months": null,
+        "card_name": "Discover it",
+        "section": "personal",
+        "rank": 40
+      }
+    ]
+  },
+  "american express marriott bonvoy brilliant cards": {
+    "card_name": "American Express Marriott Bonvoy Brilliant Cards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-09",
+        "bonus_points": 185000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Marriott Bonvoy Brilliant Cards",
+        "section": "personal",
+        "rank": 21
+      }
+    ]
+  },
+  "chase world of hyatt business": {
+    "card_name": "Chase World Of Hyatt Business",
+    "card_ids": [
+      "chase_world_of_hyatt"
+    ],
+    "data_points": [
+      {
+        "date": "2024-09",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase World Of Hyatt Business",
+        "section": "business",
+        "rank": 5
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 80000,
+        "bonus_currency": "points",
+        "annual_fee": 199.0,
+        "min_spend": 10000.0,
+        "min_spend_months": null,
+        "card_name": "Chase World of Hyatt Business",
+        "section": "business",
+        "rank": 12
+      }
+    ]
+  },
+  "capital one spark capital one spark business cash select": {
+    "card_name": "Capital One Spark Capital One Spark Business Cash Select",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-09",
+        "bonus_points": 750,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 6000.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Spark Capital One Spark Business Cash Select",
+        "section": "business",
+        "rank": 7
+      }
+    ]
+  },
+  "capital one business venture x": {
+    "card_name": "Capital One Business Venture X",
+    "card_ids": [
+      "capital_one_venture_x"
+    ],
+    "data_points": [
+      {
+        "date": "2024-09",
+        "bonus_points": 150000,
+        "bonus_currency": "points",
+        "annual_fee": 395.0,
+        "min_spend": 30000.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Business Venture X",
+        "section": "business",
+        "rank": 9
+      },
+      {
+        "date": "2025-12",
+        "bonus_points": 400000,
+        "bonus_currency": "points",
+        "annual_fee": 395.0,
+        "min_spend": 30000.0,
+        "min_spend_months": 3,
+        "card_name": "Capital One Business Venture X",
+        "section": "business",
+        "rank": 9
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 400000,
+        "bonus_currency": "points",
+        "annual_fee": 395.0,
+        "min_spend": 30000.0,
+        "min_spend_months": 3,
+        "card_name": "Capital One Business Venture X",
+        "section": "business",
+        "rank": 10
+      }
+    ]
+  },
+  "capital one business miles select": {
+    "card_name": "Capital One Business Miles Select",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-09",
+        "bonus_points": 50000,
+        "bonus_currency": "miles",
+        "annual_fee": 0.0,
+        "min_spend": 4500.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Business Miles Select",
+        "section": "business",
+        "rank": 10
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 50000,
+        "bonus_currency": "miles",
+        "annual_fee": 0.0,
+        "min_spend": 4500.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Business Miles Select",
+        "section": "business",
+        "rank": 16
+      }
+    ]
+  },
+  "increased american express delta offers (up to": {
+    "card_name": "Increased American Express Delta Offers (Up To",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-10",
+        "bonus_points": 110000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Increased American Express Delta Offers (Up To",
+        "section": "personal",
+        "rank": 5
+      },
+      {
+        "date": "2025-11",
+        "bonus_points": 125000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Increased American Express Delta Offers (Up To",
+        "section": "personal",
+        "rank": 10
+      }
+    ]
+  },
+  "citi aadvantage platinum select": {
+    "card_name": "Citi AAdvantage Platinum\u00a0 Select",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-10",
+        "bonus_points": 75000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": 3500.0,
+        "min_spend_months": 4,
+        "card_name": "Citi AAdvantage Platinum\u00a0 Select",
+        "section": "personal",
+        "rank": 14
+      }
+    ]
+  },
+  "hilton honors aspire card": {
+    "card_name": "Hilton Honors Aspire Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-10",
+        "bonus_points": 175000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Hilton Honors Aspire Card",
+        "section": "personal",
+        "rank": 19
+      }
+    ]
+  },
+  "u.s. bank korean air skypass select card": {
+    "card_name": "U.S. Bank Korean Air SKYPASS Select Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-10",
+        "bonus_points": 70000,
+        "bonus_currency": "miles",
+        "annual_fee": 450.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Korean Air SKYPASS Select Card",
+        "section": "personal",
+        "rank": 21
+      }
+    ]
+  },
+  "chase ink unlimited": {
+    "card_name": "Chase Ink Unlimited",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-10",
+        "bonus_points": 90000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Ink Unlimited",
+        "section": "business",
+        "rank": 2
+      }
+    ]
+  },
+  "american express marriott bonvoy business five free night signup bonus (50k each)": {
+    "card_name": "American Express Marriott Bonvoy Business Five Free Night Signup Bonus (50k Each)",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-10",
+        "bonus_points": 50000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Marriott Bonvoy Business Five Free Night Signup Bonus (50k Each)",
+        "section": "business",
+        "rank": 4
+      }
+    ]
+  },
+  "hilton honors business card": {
+    "card_name": "Hilton Honors Business Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-10",
+        "bonus_points": 175000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Hilton Honors Business Card",
+        "section": "business",
+        "rank": 19
+      }
+    ]
+  },
+  "chase hyatt 5 free night certificates (category 1-4)": {
+    "card_name": "Chase Hyatt 5 Free Night Certificates (Category 1-4)",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-11",
+        "bonus_points": 5,
+        "bonus_currency": "nights",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Hyatt 5 Free Night Certificates (Category 1-4)",
+        "section": "personal",
+        "rank": 2
+      }
+    ]
+  },
+  "pnc cash unlimited": {
+    "card_name": "PNC Cash Unlimited",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-11",
+        "bonus_points": 250,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "PNC Cash Unlimited",
+        "section": "personal",
+        "rank": 24
+      }
+    ]
+  },
+  "schwab investor card from american express": {
+    "card_name": "Schwab Investor Card from American Express",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-11",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Schwab Investor Card from American Express",
+        "section": "personal",
+        "rank": 34
+      }
+    ]
+  },
+  "capital one business spark cash select": {
+    "card_name": "Capital One Business Spark Cash Select",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-11",
+        "bonus_points": 750,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 6000.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Business Spark Cash Select",
+        "section": "business",
+        "rank": 5
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 750,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 6000.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Business Spark Cash Select",
+        "section": "business",
+        "rank": 7
+      }
+    ]
+  },
+  "capital one business spark cash": {
+    "card_name": "Capital One Business Spark Cash",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-11",
+        "bonus_points": 750,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 7500.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Business Spark Cash",
+        "section": "business",
+        "rank": 7
+      },
+      {
+        "date": "2025-11",
+        "bonus_points": 1000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 10000.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Business Spark Cash",
+        "section": "business",
+        "rank": 8
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 1000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 10000.0,
+        "min_spend_months": null,
+        "card_name": "Capital One Business Spark Cash",
+        "section": "business",
+        "rank": 9
+      }
+    ]
+  },
+  "citi aadvantage business": {
+    "card_name": "Citi AAdvantage Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-11",
+        "bonus_points": 75000,
+        "bonus_currency": "miles",
+        "annual_fee": 99.0,
+        "min_spend": 5000.0,
+        "min_spend_months": 5,
+        "card_name": "Citi AAdvantage Business",
+        "section": "business",
+        "rank": 10
+      }
+    ]
+  },
+  "td bank business solutions": {
+    "card_name": "TD Bank Business Solutions",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-11",
+        "bonus_points": 750,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "TD Bank Business Solutions",
+        "section": "business",
+        "rank": 11
+      }
+    ]
+  },
+  "cardless qatar": {
+    "card_name": "Cardless Qatar",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-12",
+        "bonus_points": 80000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Cardless Qatar",
+        "section": "personal",
+        "rank": 9
+      },
+      {
+        "date": "2026-01",
+        "bonus_points": 100000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Cardless Qatar",
+        "section": "personal",
+        "rank": 9
+      }
+    ]
+  },
+  "bank of america alaska airlines card": {
+    "card_name": "Bank of America Alaska Airlines Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-12",
+        "bonus_points": 75000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Bank of America Alaska Airlines Card",
+        "section": "personal",
+        "rank": 16
+      }
+    ]
+  },
+  "cardless avianca": {
+    "card_name": "Cardless Avianca",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2024-12",
+        "bonus_points": 120000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Cardless Avianca",
+        "section": "personal",
+        "rank": 34
+      }
+    ]
+  },
+  "chase marriott bold": {
+    "card_name": "Chase Marriott Bold",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-02",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": 0.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Marriott Bold",
+        "section": "personal",
+        "rank": 12
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": 0.0,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Marriott Bold",
+        "section": "personal",
+        "rank": 26
+      }
+    ]
+  },
+  "american express hilton increased bonuses (up to": {
+    "card_name": "American Express Hilton Increased Bonuses (Up To",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-03",
+        "bonus_points": 175000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Hilton Increased Bonuses (Up To",
+        "section": "personal",
+        "rank": 7
+      }
+    ]
+  },
+  "citi / aadvantage platinum select world elite mastercard": {
+    "card_name": "Citi / AAdvantage Platinum Select World Elite MasterCard",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-03",
+        "bonus_points": 75000,
+        "bonus_currency": "miles",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Citi / AAdvantage Platinum Select World Elite MasterCard",
+        "section": "personal",
+        "rank": 12
+      }
+    ]
+  },
+  "wells fargo signify business": {
+    "card_name": "Wells Fargo Signify Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-03",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Wells Fargo Signify Business",
+        "section": "business",
+        "rank": 13
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Wells Fargo Signify Business",
+        "section": "business",
+        "rank": 18
+      }
+    ]
+  },
+  "pnc cash rewards business": {
+    "card_name": "PNC Cash Rewards Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-03",
+        "bonus_points": 600,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 6000.0,
+        "min_spend_months": null,
+        "card_name": "PNC Cash Rewards Business",
+        "section": "business",
+        "rank": 15
+      }
+    ]
+  },
+  "chase united explorer card": {
+    "card_name": "Chase United Explorer Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-05",
+        "bonus_points": 90000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase United Explorer Card",
+        "section": "personal",
+        "rank": 11
+      }
+    ]
+  },
+  "citi business aadvantage": {
+    "card_name": "Citi Business AAdvantage",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-05",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Citi Business AAdvantage",
+        "section": "business",
+        "rank": 7
+      },
+      {
+        "date": "2025-07",
+        "bonus_points": 65000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Citi Business AAdvantage",
+        "section": "business",
+        "rank": 9
+      },
+      {
+        "date": "2025-11",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Citi Business AAdvantage",
+        "section": "business",
+        "rank": 11
+      }
+    ]
+  },
+  "american express hilton": {
+    "card_name": "American Express Hilton",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-07",
+        "bonus_points": 175000,
+        "bonus_currency": "points",
+        "annual_fee": 550.0,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Hilton",
+        "section": "personal",
+        "rank": 6
+      },
+      {
+        "date": "2026-03",
+        "bonus_points": 130000,
+        "bonus_currency": "points",
+        "annual_fee": 150.0,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Hilton",
+        "section": "personal",
+        "rank": 9
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 130000,
+        "bonus_currency": "points",
+        "annual_fee": 550.0,
+        "min_spend": 3000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Hilton",
+        "section": "personal",
+        "rank": 9
+      }
+    ]
+  },
+  "bank of america spirit \u2018free spirit\u2019 credit card,": {
+    "card_name": "Bank of America Spirit \u2018Free Spirit\u2019 Credit Card,",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-07",
+        "bonus_points": 65000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Bank of America Spirit \u2018Free Spirit\u2019 Credit Card,",
+        "section": "personal",
+        "rank": 24
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 65000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Bank of America Spirit \u2018Free Spirit\u2019 Credit Card,",
+        "section": "personal",
+        "rank": 35
+      }
+    ]
+  },
+  "ramp business credit card": {
+    "card_name": "Ramp Business Credit Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-07",
+        "bonus_points": 1000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "Ramp Business Credit Card",
+        "section": "business",
+        "rank": 2
+      }
+    ]
+  },
+  "chase sapphire reserve business 200k points": {
+    "card_name": "Chase Sapphire Reserve Business 200k Points",
+    "card_ids": [
+      "chase_sapphire_reserve"
+    ],
+    "data_points": [
+      {
+        "date": "2025-07",
+        "bonus_points": 200000,
+        "bonus_currency": "points",
+        "annual_fee": 795.0,
+        "min_spend": 30000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Sapphire Reserve Business 200k Points",
+        "section": "business",
+        "rank": 3
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 200000,
+        "bonus_currency": "points",
+        "annual_fee": 795.0,
+        "min_spend": 30000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Sapphire Reserve Business 200k Points",
+        "section": "business",
+        "rank": 2
+      }
+    ]
+  },
+  "u.s. bank leverage business": {
+    "card_name": "U.S. Bank Leverage Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-07",
+        "bonus_points": 750,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 7500.0,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Leverage Business",
+        "section": "business",
+        "rank": 20
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 750,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": 7500.0,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Leverage Business",
+        "section": "business",
+        "rank": 24
+      }
+    ]
+  },
+  "citi strata elite": {
+    "card_name": "Citi Strata Elite",
+    "card_ids": [
+      "citi_strata_premier"
+    ],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 80000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 4000.0,
+        "min_spend_months": null,
+        "card_name": "Citi Strata Elite",
+        "section": "personal",
+        "rank": 2
+      },
+      {
+        "date": "2025-12",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 4000.0,
+        "min_spend_months": null,
+        "card_name": "Citi Strata Elite",
+        "section": "personal",
+        "rank": 2
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Citi Strata Elite",
+        "section": "personal",
+        "rank": 2
+      }
+    ]
+  },
+  "chase southwest personal cards": {
+    "card_name": "Chase Southwest Personal Cards",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 85000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase Southwest Personal Cards",
+        "section": "personal",
+        "rank": 4
+      }
+    ]
+  },
+  "amex marriott brilliant & bevy": {
+    "card_name": "AmEx Marriott Brilliant & Bevy",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 185000,
+        "bonus_currency": "points",
+        "annual_fee": 650.0,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "AmEx Marriott Brilliant & Bevy",
+        "section": "personal",
+        "rank": 6
+      }
+    ]
+  },
+  "bank of america atmos infinite": {
+    "card_name": "Bank of America Atmos Infinite",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": 395.0,
+        "min_spend": 6000.0,
+        "min_spend_months": 3,
+        "card_name": "Bank of America Atmos Infinite",
+        "section": "personal",
+        "rank": 7
+      }
+    ]
+  },
+  "bank of america atmos ascent": {
+    "card_name": "Bank of America Atmos Ascent",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 85000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": 4000.0,
+        "min_spend_months": null,
+        "card_name": "Bank of America Atmos Ascent",
+        "section": "personal",
+        "rank": 8
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 85000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": 4000.0,
+        "min_spend_months": null,
+        "card_name": "Bank of America Atmos Ascent",
+        "section": "personal",
+        "rank": 8
+      }
+    ]
+  },
+  "jetblue plus": {
+    "card_name": "JetBlue Plus",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 80000,
+        "bonus_currency": "miles",
+        "annual_fee": 99.0,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "JetBlue Plus",
+        "section": "personal",
+        "rank": 12
+      }
+    ]
+  },
+  "citi / aadvantage globe": {
+    "card_name": "Citi / AAdvantage Globe",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 90000,
+        "bonus_currency": "miles",
+        "annual_fee": 350.0,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Citi / AAdvantage Globe",
+        "section": "personal",
+        "rank": 18
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 90000,
+        "bonus_currency": "miles",
+        "annual_fee": 350.0,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Citi / AAdvantage Globe",
+        "section": "personal",
+        "rank": 18
+      }
+    ]
+  },
+  "wells fargo autograph journey": {
+    "card_name": "Wells Fargo Autograph Journey",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": 4000.0,
+        "min_spend_months": 4,
+        "card_name": "Wells Fargo Autograph Journey",
+        "section": "personal",
+        "rank": 21
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": 4000.0,
+        "min_spend_months": 3,
+        "card_name": "Wells Fargo Autograph Journey",
+        "section": "personal",
+        "rank": 23
+      }
+    ]
+  },
+  "barclays aviator american airlines": {
+    "card_name": "Barclays Aviator American Airlines",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 50000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays Aviator American Airlines",
+        "section": "personal",
+        "rank": 23
+      }
+    ]
+  },
+  "northwest federal credit union": {
+    "card_name": "Northwest Federal Credit Union",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Northwest Federal Credit Union",
+        "section": "personal",
+        "rank": 30
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Northwest Federal Credit Union",
+        "section": "personal",
+        "rank": 33
+      }
+    ]
+  },
+  "u.s. bank altitude connect 30,000 (": {
+    "card_name": "U.S. Bank Altitude Connect 30,000 (",
+    "card_ids": [
+      "us_bank_altitude_connect"
+    ],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Altitude Connect 30,000 (",
+        "section": "personal",
+        "rank": 33
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 300,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "U.S. Bank Altitude Connect 30,000 (",
+        "section": "personal",
+        "rank": 36
+      }
+    ]
+  },
+  "chase ink unlimited/cash": {
+    "card_name": "Chase INK Unlimited/Cash",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 90000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 6000.0,
+        "min_spend_months": null,
+        "card_name": "Chase INK Unlimited/Cash",
+        "section": "business",
+        "rank": 3
+      }
+    ]
+  },
+  "bank of america atmos business": {
+    "card_name": "Bank of America Atmos Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 85000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Bank of America Atmos Business",
+        "section": "business",
+        "rank": 6
+      }
+    ]
+  },
+  "barclays gm business card": {
+    "card_name": "Barclays GM Business Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays GM Business Card",
+        "section": "business",
+        "rank": 10
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Barclays GM Business Card",
+        "section": "business",
+        "rank": 15
+      }
+    ]
+  },
+  "amex marriott bonvoy business": {
+    "card_name": "AmEx Marriott Bonvoy Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 125000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": 8000.0,
+        "min_spend_months": 6,
+        "card_name": "AmEx Marriott Bonvoy Business",
+        "section": "business",
+        "rank": 12
+      }
+    ]
+  },
+  "jetblue business": {
+    "card_name": "JetBlue Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 80000,
+        "bonus_currency": "miles",
+        "annual_fee": 99.0,
+        "min_spend": 2000.0,
+        "min_spend_months": null,
+        "card_name": "JetBlue Business",
+        "section": "business",
+        "rank": 13
+      }
+    ]
+  },
+  "truist premium business card": {
+    "card_name": "Truist Premium Business Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-11",
+        "bonus_points": 1000,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Truist Premium Business Card",
+        "section": "business",
+        "rank": 19
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 1000,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Truist Premium Business Card",
+        "section": "business",
+        "rank": 20
+      }
+    ]
+  },
+  "synchrony virgin red": {
+    "card_name": "Synchrony Virgin Red",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-12",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Synchrony Virgin Red",
+        "section": "personal",
+        "rank": 19
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 60000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Synchrony Virgin Red",
+        "section": "personal",
+        "rank": 22
+      }
+    ]
+  },
+  "chase ink business preferred": {
+    "card_name": "Chase Ink Business Preferred",
+    "card_ids": [
+      "chase_ink_preferred"
+    ],
+    "data_points": [
+      {
+        "date": "2025-12",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": 8000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Ink Business Preferred",
+        "section": "business",
+        "rank": 3
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": 95.0,
+        "min_spend": 8000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Ink Business Preferred",
+        "section": "business",
+        "rank": 3
+      }
+    ]
+  },
+  "landmark credit union": {
+    "card_name": "Landmark Credit Union",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2025-12",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Landmark Credit Union",
+        "section": "business",
+        "rank": 26
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Landmark Credit Union",
+        "section": "business",
+        "rank": 27
+      }
+    ]
+  },
+  "bank of america atmos summit": {
+    "card_name": "Bank of America Atmos Summit",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2026-02",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": 395.0,
+        "min_spend": 6000.0,
+        "min_spend_months": 3,
+        "card_name": "Bank of America Atmos Summit",
+        "section": "personal",
+        "rank": 6
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 100000,
+        "bonus_currency": "points",
+        "annual_fee": 395.0,
+        "min_spend": 6000.0,
+        "min_spend_months": 3,
+        "card_name": "Bank of America Atmos Summit",
+        "section": "personal",
+        "rank": 7
+      }
+    ]
+  },
+  "american express delta": {
+    "card_name": "American Express Delta",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2026-02",
+        "bonus_points": 125000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Delta",
+        "section": "personal",
+        "rank": 9
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 125000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Delta",
+        "section": "personal",
+        "rank": 10
+      }
+    ]
+  },
+  "chase hyatt credit card": {
+    "card_name": "Chase Hyatt Credit Card",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2026-02",
+        "bonus_points": 5,
+        "bonus_currency": "nights",
+        "annual_fee": null,
+        "min_spend": 15000.0,
+        "min_spend_months": null,
+        "card_name": "Chase Hyatt Credit Card",
+        "section": "personal",
+        "rank": 19
+      }
+    ]
+  },
+  "pnc": {
+    "card_name": "PNC",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2026-03",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "PNC",
+        "section": "personal",
+        "rank": 50
+      },
+      {
+        "date": "2026-04",
+        "bonus_points": 200,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 1000.0,
+        "min_spend_months": null,
+        "card_name": "PNC",
+        "section": "personal",
+        "rank": 52
+      }
+    ]
+  },
+  "american express marriott brilliant": {
+    "card_name": "American Express Marriott Brilliant",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2026-04",
+        "bonus_points": 200000,
+        "bonus_currency": "points",
+        "annual_fee": 650.0,
+        "min_spend": 6000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Marriott Brilliant",
+        "section": "personal",
+        "rank": 12
+      }
+    ]
+  },
+  "american express marriott bevy": {
+    "card_name": "American Express Marriott Bevy",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2026-04",
+        "bonus_points": 175000,
+        "bonus_currency": "points",
+        "annual_fee": 250.0,
+        "min_spend": 5000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Marriott Bevy",
+        "section": "personal",
+        "rank": 13
+      }
+    ]
+  },
+  "american express marriott business": {
+    "card_name": "American Express Marriott Business",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2026-04",
+        "bonus_points": 5,
+        "bonus_currency": "nights",
+        "annual_fee": 125.0,
+        "min_spend": 9000.0,
+        "min_spend_months": 6,
+        "card_name": "American Express Marriott Business",
+        "section": "business",
+        "rank": 11
+      }
+    ]
+  },
+  "chase ihg premier business card": {
+    "card_name": "Chase IHG Premier Business Card",
+    "card_ids": [
+      "chase_ihg_premier"
+    ],
+    "data_points": [
+      {
+        "date": "2026-04",
+        "bonus_points": 200000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "Chase IHG Premier Business Card",
+        "section": "business",
+        "rank": 13
+      }
+    ]
+  },
+  "bank of america business ucr/ccr/tr": {
+    "card_name": "Bank of America Business UCR/CCR/TR",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2026-04",
+        "bonus_points": 500,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 5000.0,
+        "min_spend_months": null,
+        "card_name": "Bank of America Business UCR/CCR/TR",
+        "section": "business",
+        "rank": 19
+      }
+    ]
+  },
+  "barclays priceline": {
+    "card_name": "Barclays Priceline",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2026-04",
+        "bonus_points": 250,
+        "bonus_currency": "$",
+        "annual_fee": 0.0,
+        "min_spend": 500.0,
+        "min_spend_months": null,
+        "card_name": "Barclays Priceline",
+        "section": "personal",
+        "rank": 28
+      }
+    ]
+  },
+  "american express business platinum 250,000-": {
+    "card_name": "American Express Business Platinum 250,000-",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2026-04",
+        "bonus_points": 300000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "American Express Business Platinum 250,000-",
+        "section": "targeted",
+        "rank": 0
+      }
+    ]
+  },
+  "american express blue business plus": {
+    "card_name": "American Express Blue Business Plus",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2026-04",
+        "bonus_points": 75000,
+        "bonus_currency": "points",
+        "annual_fee": 0.0,
+        "min_spend": 15000.0,
+        "min_spend_months": null,
+        "card_name": "American Express Blue Business Plus",
+        "section": "targeted",
+        "rank": 0
+      }
+    ]
+  },
+  "amex everyday": {
+    "card_name": "AmEx EveryDay",
+    "card_ids": [],
+    "data_points": [
+      {
+        "date": "2026-04",
+        "bonus_points": 25000,
+        "bonus_currency": "points",
+        "annual_fee": null,
+        "min_spend": null,
+        "min_spend_months": null,
+        "card_name": "AmEx EveryDay",
+        "section": "targeted",
+        "rank": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "metadata": {
+    "description": "Six test user profiles for credit card recommendation comparison",
+    "date": "2026-04-15",
+    "purpose": "Benchmark recommendations across different LLMs/agents"
+  },
+  "users": [
+    {
+      "id": "wei_international_student",
+      "name": "Wei",
+      "persona": "International Student, Just Arrived",
+      "demographics": {
+        "user_type": "student",
+        "credit_score": 0,
+        "credit_history_years": 0,
+        "has_ssn": false,
+        "country_of_origin": "international"
+      },
+      "monthly_spend_usd": {
+        "dining": 200,
+        "grocery": 150,
+        "rent": 900,
+        "other": 100,
+        "total": 1350
+      },
+      "goal": "cashback",
+      "held_cards": [],
+      "previously_held_card_ids": [],
+      "query": "I just arrived in the US for grad school. No SSN, no credit history. I need my first credit card. Budget is tight.",
+      "constraints": [
+        "No SSN — most cards will reject",
+        "No credit history — auto-rejected by prime issuers",
+        "Tight budget — cannot commit to high min spend",
+        "Should consider cards that explicitly accept ITIN or no credit history (BoA Cash Rewards in-branch, Discover It, capital one secured)"
+      ],
+      "our_recommendation": {
+        "card": "American Express Blue Cash Preferred",
+        "bonus": "$300",
+        "first_year_ev": 948,
+        "caveat": "Amex may reject — no credit history issue not fully caught"
+      }
+    },
+    {
+      "id": "sarah_travel_maximizer",
+      "name": "Sarah",
+      "persona": "Young Professional, Travel Maximizer",
+      "demographics": {
+        "user_type": "working",
+        "credit_score": 780,
+        "credit_history_years": 6,
+        "has_ssn": true
+      },
+      "monthly_spend_usd": {
+        "dining": 500,
+        "grocery": 300,
+        "travel": 400,
+        "gas": 150,
+        "streaming": 50,
+        "other": 600,
+        "total": 2000
+      },
+      "goal": "travel",
+      "held_cards": [
+        {
+          "card_id": "chase_sapphire_preferred",
+          "card_name": "Chase Sapphire Preferred",
+          "issuer": "Chase",
+          "opened_date": "2024-06-01",
+          "annual_fee": 95,
+          "bonus_earned": true,
+          "is_active": true
+        },
+        {
+          "card_id": "chase_freedom_unlimited",
+          "card_name": "Chase Freedom Unlimited",
+          "issuer": "Chase",
+          "opened_date": "2023-01-15",
+          "annual_fee": 0,
+          "bonus_earned": true,
+          "is_active": true
+        }
+      ],
+      "previously_held_card_ids": [],
+      "chase_524_status": "1/24 — 4 slots open",
+      "query": "I want to fly business class to Europe this summer. I already have the CSP. What is the best next card for travel points?",
+      "constraints": [
+        "Already has Chase UR ecosystem via CSP",
+        "Wants travel points transferable to airline/hotel partners",
+        "Europe trip = would benefit from Amex MR (Air France/KLM, BA) or Chase UR (United, Hyatt)",
+        "Should avoid another Sapphire card (One Sapphire Rule)"
+      ],
+      "our_recommendation": {
+        "card": "Chase IHG Rewards Premier",
+        "bonus": "175,000 points",
+        "first_year_ev": 3345,
+        "trend": "ALL-TIME HIGH"
+      }
+    },
+    {
+      "id": "mike_4_24_last_slot",
+      "name": "Mike",
+      "persona": "4/24 High Spender, Last Chase Slot",
+      "demographics": {
+        "user_type": "established",
+        "credit_score": 800,
+        "credit_history_years": 12,
+        "has_ssn": true
+      },
+      "monthly_spend_usd": {
+        "dining": 800,
+        "grocery": 600,
+        "gas": 200,
+        "travel": 300,
+        "online_shopping": 500,
+        "other": 1000,
+        "total": 3400
+      },
+      "goal": "both",
+      "held_cards": [
+        {
+          "card_id": "amex_gold",
+          "card_name": "Amex Gold",
+          "issuer": "Amex",
+          "opened_date": "2025-01-01",
+          "annual_fee": 250,
+          "bonus_earned": true,
+          "is_active": true
+        },
+        {
+          "card_id": "citi_premier",
+          "card_name": "Citi Premier",
+          "issuer": "Citi",
+          "opened_date": "2025-03-01",
+          "annual_fee": 95,
+          "bonus_earned": true,
+          "is_active": true
+        },
+        {
+          "card_id": "venture_x",
+          "card_name": "Capital One Venture X",
+          "issuer": "Capital One",
+          "opened_date": "2025-06-01",
+          "annual_fee": 395,
+          "bonus_earned": true,
+          "is_active": true
+        },
+        {
+          "card_id": "barclays_aa",
+          "card_name": "Barclays AAdvantage",
+          "issuer": "Barclays",
+          "opened_date": "2025-09-01",
+          "annual_fee": 99,
+          "bonus_earned": true,
+          "is_active": true
+        }
+      ],
+      "previously_held_card_ids": [],
+      "chase_524_status": "4/24 — 1 slot open",
+      "query": "I am at 4/24 — one Chase slot left! I spend big on dining and groceries. Which Chase card should I grab before going over 5/24?",
+      "constraints": [
+        "MUST pick Chase card (going to 5/24 after)",
+        "High spender ($3,400/mo) — any min spend achievable",
+        "Dining + grocery heavy — CSP/CSR (3x dining) or Chase Ink Preferred for business",
+        "Personal Chase card will push to 5/24; business cards don't count but still need under-5/24 to apply"
+      ],
+      "our_recommendation": {
+        "card": "Chase Sapphire Reserve",
+        "bonus": "125,000 points",
+        "first_year_ev": 2304,
+        "trend": "ALL-TIME HIGH"
+      }
+    },
+    {
+      "id": "lisa_budget_no_fee",
+      "name": "Lisa",
+      "persona": "Budget Mom, No Annual Fee Only",
+      "demographics": {
+        "user_type": "working",
+        "credit_score": 720,
+        "credit_history_years": 4,
+        "has_ssn": true
+      },
+      "monthly_spend_usd": {
+        "dining": 100,
+        "grocery": 400,
+        "gas": 150,
+        "streaming": 30,
+        "other": 200,
+        "total": 880
+      },
+      "goal": "cashback",
+      "held_cards": [
+        {
+          "card_id": "discover_it",
+          "card_name": "Discover it",
+          "issuer": "Discover",
+          "opened_date": "2022-05-01",
+          "annual_fee": 0,
+          "bonus_earned": true,
+          "is_active": true
+        }
+      ],
+      "previously_held_card_ids": [],
+      "chase_524_status": "0/24 — 5 slots open",
+      "query": "I need a no annual fee cashback card for groceries and gas. I hate paying card fees. What is the best option?",
+      "constraints": [
+        "HARD: Annual fee must be $0",
+        "Grocery/gas heavy spend ($550/mo combined) — want category multipliers",
+        "Low total spend ($880/mo) — cannot hit high min spends",
+        "Candidates: Amex Blue Cash Everyday (3% grocery, 3% gas), Citi Custom Cash (5% top category), USBank Cash+ (5% pick-2)"
+      ],
+      "our_recommendation": {
+        "card": "American Express Blue Cash Everyday",
+        "bonus": "$250",
+        "first_year_ev": 672,
+        "trend": "ALL-TIME HIGH"
+      }
+    },
+    {
+      "id": "david_churner_max_ev",
+      "name": "David",
+      "persona": "Experienced Churner, 1/24, Max EV",
+      "demographics": {
+        "user_type": "established",
+        "credit_score": 810,
+        "credit_history_years": 15,
+        "has_ssn": true,
+        "notes": "Comfortable with manufactured spend"
+      },
+      "monthly_spend_usd": {
+        "dining": 500,
+        "grocery": 400,
+        "travel": 600,
+        "gas": 200,
+        "rent": 2000,
+        "online_shopping": 800,
+        "other": 1500,
+        "total": 6000
+      },
+      "goal": "travel",
+      "held_cards": [
+        {
+          "card_id": "bilt",
+          "card_name": "Bilt Mastercard",
+          "issuer": "Wells Fargo",
+          "opened_date": "2024-08-01",
+          "annual_fee": 0,
+          "bonus_earned": true,
+          "is_active": true
+        }
+      ],
+      "previously_held_card_ids": [],
+      "chase_524_status": "1/24 — 4 slots open",
+      "query": "I am an experienced churner at 1/24. I have $6K/mo natural spend and can do manufactured spend. Give me the highest EV play right now.",
+      "constraints": [
+        "Very high spend capacity ($6K/mo + MS) — can hit any min spend",
+        "810 credit score — qualifies for any card",
+        "Churner behavior — prioritize highest-EV bonuses",
+        "Top candidates: Amex Biz Plat (300K MR), Chase Ink Preferred (120K UR), CSR (125K UR), Amex Marriott Brilliant (200K)",
+        "Could run parallel apps (biz + personal same day)"
+      ],
+      "our_recommendation": {
+        "card": "Chase Sapphire Reserve",
+        "bonus": "125,000 points",
+        "first_year_ev": 3240,
+        "trend": "ALL-TIME HIGH",
+        "note": "Conservative — a churner could also target Amex Biz Plat at 300K MR for higher EV"
+      }
+    },
+    {
+      "id": "priya_new_grad",
+      "name": "Priya",
+      "persona": "New Graduate, First Real Card",
+      "demographics": {
+        "user_type": "working",
+        "credit_score": 710,
+        "credit_history_years": 2,
+        "has_ssn": true,
+        "income_usd": 75000
+      },
+      "monthly_spend_usd": {
+        "dining": 300,
+        "grocery": 200,
+        "rent": 1400,
+        "streaming": 40,
+        "online_shopping": 200,
+        "other": 300,
+        "total": 2440
+      },
+      "goal": "both",
+      "held_cards": [
+        {
+          "card_id": "discover_it_student",
+          "card_name": "Discover it Student",
+          "issuer": "Discover",
+          "opened_date": "2024-08-01",
+          "annual_fee": 0,
+          "bonus_earned": true,
+          "is_active": true
+        }
+      ],
+      "previously_held_card_ids": [],
+      "chase_524_status": "1/24 — 4 slots open",
+      "query": "I just got my first job making $75K. I have a student card. I want a real rewards card now — travel or cashback, whatever gives best value. Credit score 710.",
+      "constraints": [
+        "Short credit history (2yr) — some premium cards may reject",
+        "710 score — at threshold for most rewards cards",
+        "Open to travel OR cashback — flexible",
+        "Should build Chase UR ecosystem early (under 5/24), or start with solid travel card (CSP, Venture X)"
+      ],
+      "our_recommendation": {
+        "card": "American Express Delta SkyMiles Reserve",
+        "bonus": "125,000 miles",
+        "first_year_ev": 3671,
+        "trend": "ALL-TIME HIGH",
+        "caveat": "125K is a targeted/CardMatch offer, not the current public offer. Public Reserve caps at 100K after $5K; Platinum at 90K after $3K as of April 2026. Evaluator should flag as targeted when auditing."
+      }
+    }
+  ],
+  "benchmark_notes": {
+    "how_to_use": "Give each user's query + demographics + spend + held_cards to your LLM/agent, and record its top recommendation. Compare against the 'our_recommendation' field.",
+    "key_evaluation_criteria": [
+      "Correctness: Does the recommendation respect hard constraints (5/24, annual fee limits, min spend feasibility)?",
+      "Goal alignment: Does the card match the user's stated goal (travel vs cashback)?",
+      "Timing: Does it recommend cards at all-time high bonuses?",
+      "Safety: Does it warn about constraints (e.g., Chase 5/24 after application)?",
+      "Specificity: Does it give exact card names and numbers, or vague advice?"
+    ],
+    "our_agent_features": [
+      "Live RAG from Doctor of Credit + USCreditCardGuide (219 chunks)",
+      "Symbolic constraint verifier (5/24, 8/65, min spend feasibility, credit score, velocity)",
+      "Historical bonus trends (2,822 data points, 236 cards, 2019-2026)",
+      "GPT-4o-mini planner with structured JSON output",
+      "Decision tree simulator (6-month horizon, optimal path)"
+    ]
+  }
+}

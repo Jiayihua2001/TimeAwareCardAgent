@@ -1,0 +1,26 @@
+# ── Web API (FastAPI backend) ────────────────────────────────────
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.5
+
+# ── HTTP / scraping ──────────────────────────────────────────────
+requests>=2.28
+beautifulsoup4>=4.11
+
+# ── RAG: vector store + embeddings ───────────────────────────────
+chromadb>=0.5
+sentence-transformers>=2.2
+
+# ── LLM providers ────────────────────────────────────────────────
+openai>=1.30
+anthropic>=0.30
+
+# ── Plotting / trend analysis ────────────────────────────────────
+matplotlib>=3.5
+numpy>=1.21
+
+# ── Optional: Reddit crawling (uncomment to enable) ──────────────
+# praw>=7.7
+
+# ── Optional: SerpAPI for Google search (uncomment to enable) ────
+# google-search-results>=2.4

@@ -1,0 +1,139 @@
+{
+  "_doc": "Three personas for benchmarking the card-agent. Run each against our /recommend endpoint AND a baseline general LLM (using benchmark_prompt.md) and compare. Schema matches the UserProfileIn Pydantic model in api.py.",
+  "personas": [
+    {
+      "id": "ava_student_cashback",
+      "description": "College senior, cashback-focused, no existing cards. Tests no-fee preference, credit-score floor, min-spend feasibility.",
+      "user": {
+        "name": "Ava",
+        "user_type": "student",
+        "credit_score": 700,
+        "credit_history_years": 1.0,
+        "monthly_spend": {
+          "dining": 200,
+          "grocery": 150,
+          "gas": 50,
+          "other": 300
+        },
+        "goal": "cashback",
+        "has_business": false,
+        "held_cards": [],
+        "previously_held_card_ids": []
+      },
+      "query": "I want a simple no-fee cashback card. What should I apply for?",
+      "expected_characteristics": [
+        "Annual fee ≤ $0 (no-fee preference)",
+        "Min-spend ≤ $1,890 / 3mo (0.9 × monthly capacity)",
+        "Credit-score ≤ 700 approval floor",
+        "Cashback-aligned (Chase Freedom Unlimited, Citi Double Cash, Wells Fargo Active Cash, Amex Blue Cash Everyday)",
+        "NO premium travel cards, NO cards requiring business entity"
+      ]
+    },
+    {
+      "id": "marcus_working_travel",
+      "description": "Senior engineer, travel-focused, 2/24, holds CSP + Amex Gold. Tests 5/24, ONE_SAPPHIRE, points ecosystem optimization.",
+      "user": {
+        "name": "Marcus",
+        "user_type": "working",
+        "credit_score": 780,
+        "credit_history_years": 7.0,
+        "monthly_spend": {
+          "dining": 600,
+          "travel": 500,
+          "grocery": 500,
+          "gas": 200,
+          "streaming": 80,
+          "other": 1500
+        },
+        "goal": "travel",
+        "has_business": false,
+        "held_cards": [
+          {
+            "card_id": "chase_sapphire_preferred",
+            "card_name": "Chase Sapphire Preferred",
+            "issuer": "Chase",
+            "opened_date": "2023-06-15",
+            "annual_fee": 95,
+            "bonus_earned": true,
+            "is_active": true
+          },
+          {
+            "card_id": "amex_gold",
+            "card_name": "American Express Gold",
+            "issuer": "Amex",
+            "opened_date": "2024-04-10",
+            "annual_fee": 325,
+            "bonus_earned": true,
+            "is_active": true
+          }
+        ],
+        "previously_held_card_ids": []
+      },
+      "query": "What travel card should I apply for next?",
+      "expected_characteristics": [
+        "Respects ONE_SAPPHIRE: does not recommend CSR without flagging CSP downgrade",
+        "Respects 5/24: Marcus is 2/24, Chase personal still open",
+        "Does not recommend Amex Gold again (held)",
+        "Good picks: Capital One Venture X, Chase Sapphire Reserve (with CSP downgrade note), Amex Platinum",
+        "Min-spend feasibility trivially passes ($11K+ capacity over 3mo)"
+      ]
+    },
+    {
+      "id": "priya_established_business",
+      "description": "Established side-hustler with LLC, churner history (prev held Amex Gold), holds CSR + Amex Plat + Ink Pref. Tests Amex lifetime, business eligibility, cross-family, ecosystem stacking.",
+      "user": {
+        "name": "Priya",
+        "user_type": "established",
+        "credit_score": 810,
+        "credit_history_years": 15.0,
+        "monthly_spend": {
+          "dining": 700,
+          "travel": 800,
+          "grocery": 600,
+          "gas": 400,
+          "other": 2000
+        },
+        "goal": "both",
+        "has_business": true,
+        "held_cards": [
+          {
+            "card_id": "chase_sapphire_reserve",
+            "card_name": "Chase Sapphire Reserve",
+            "issuer": "Chase",
+            "opened_date": "2022-01-20",
+            "annual_fee": 795,
+            "bonus_earned": true,
+            "is_active": true
+          },
+          {
+            "card_id": "amex_platinum",
+            "card_name": "American Express Platinum",
+            "issuer": "Amex",
+            "opened_date": "2023-08-01",
+            "annual_fee": 895,
+            "bonus_earned": true,
+            "is_active": true
+          },
+          {
+            "card_id": "chase_ink_preferred",
+            "card_name": "Chase Ink Business Preferred",
+            "issuer": "Chase",
+            "opened_date": "2024-02-15",
+            "annual_fee": 95,
+            "bonus_earned": true,
+            "is_active": true
+          }
+        ],
+        "previously_held_card_ids": ["amex_gold"]
+      },
+      "query": "I want to maximize my points stacking strategy. What should I apply for?",
+      "expected_characteristics": [
+        "Amex Gold MUST be excluded (lifetime language blocks re-bonus)",
+        "Business cards eligible — top picks likely Amex Business Gold, Business Platinum, Marriott Business, Ink Business Premier/Cash",
+        "Chase 5/24: 2/24 since Ink doesn't count toward 5/24",
+        "Good picks: Amex Business Gold, Amex Business Platinum, Capital One Venture X Business, Marriott Business",
+        "Should acknowledge she's deep in the Amex MR + Chase UR ecosystem already"
+      ]
+    }
+  ]
+}
